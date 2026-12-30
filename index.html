@@ -354,6 +354,117 @@ body.focus-view .stage-banner{min-height:0;padding:12px 20px}body.focus-view .st
 .r14 .r18-chart .mini{color:#34475a;font-weight:550}
 @media(max-width:820px){.r14 .r18-gender-row{grid-template-columns:minmax(100px,1fr) minmax(80px,1.5fr) minmax(136px,auto);gap:7px}.r14 .r18-exact{font-size:15px;gap:5px}.r14 .r18-exact b{min-width:63px;padding:6px}.r14 .r18-sport,.r14 .r18-studybar-label{font-size:16px}}
 @media(max-width:550px){.r14 .r18-gender-row{grid-template-columns:minmax(0,1fr) auto;padding:9px 8px}.r14 .r18-exact{font-size:14px}.r14 .r18-exact b{min-width:55px;padding:5px}.r14 .r18-sport,.r14 .r18-studybar-label{font-size:15px}.r14 .r18-study-value{font-size:17px}}
+</style><style>/* R20: four semantic concept groups and explanatory callouts. */
+.r20-collect{--concept:#3459a3;--concept-dark:#29447e;--concept-bg:#edf2ff;--concept-edge:#c8d6f2}
+.r20-calculate{--concept:#7544aa;--concept-dark:#583286;--concept-bg:#f4edff;--concept-edge:#dbc9f2}
+.r20-read{--concept:#14796d;--concept-dark:#0e5c54;--concept-bg:#e9f8f4;--concept-edge:#b7ded3}
+.r20-evaluate{--concept:#a46614;--concept-dark:#784a0b;--concept-bg:#fff4da;--concept-edge:#e9d19b}
+.r14 .r20-groups{display:grid;gap:10px;margin:13px 0}
+.r14 .r20-group{background:var(--concept-bg);border:1px solid var(--concept-edge);border-left:5px solid var(--concept);border-radius:12px;overflow:hidden;padding:0;margin:0}
+.r14 .r20-grouphead{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:13px 14px;cursor:pointer;list-style:none;color:var(--concept-dark)}
+.r14 .r20-grouphead::-webkit-details-marker{display:none}
+.r14 .r20-grouphead b{display:block;font-size:18px;line-height:1.35}
+.r14 .r20-grouphead small{display:block;font-size:12px;color:#364e65;margin-top:4px;font-weight:500}
+.r14 .r20-groupcount{flex:none;font-size:12px;font-weight:750;background:#fff;border:1px solid var(--concept-edge);border-radius:7px;padding:7px 9px}
+.r14 .r20-groupcount:after{content:' +';font-weight:900}
+.r14 .r20-group[open]>.r20-grouphead .r20-groupcount:after{content:' −'}
+.r14 .r20-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;padding:0 13px 13px;align-items:start}
+.r14 .r20-card{background:#fff;border:1px solid var(--concept-edge);border-radius:10px;padding:0;margin:0;overflow:hidden}
+.r14 .r20-card summary{display:block;position:relative;padding:12px 35px 12px 12px;cursor:pointer;list-style:none;color:#172c42}
+.r14 .r20-card summary::-webkit-details-marker{display:none}
+.r14 .r20-title{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.r14 .r20-title>b{font-size:16px;line-height:1.35;font-weight:800;color:var(--concept-dark)}
+.r20-pos{background:#eaf0f6;color:#294158;border:1px solid #d5e0e9;border-radius:5px;font-size:11px;font-weight:800;line-height:1.3;padding:3px 6px;text-transform:uppercase;white-space:nowrap}
+.r14 .r20-cardvn{display:block;font-size:13px;color:#344d63;margin-top:5px;line-height:1.35}
+.r14 .r20-expand{position:absolute;right:12px;top:16px;color:var(--concept-dark);font-weight:900}
+.r14 .r20-card[open] .r20-expand{transform:rotate(180deg)}
+.r14 .r20-cardbody{padding:12px;border-top:1px solid var(--concept-edge);font-size:14px;line-height:1.55;color:#21364a}
+.r14 .r20-cardbody p{margin:4px 0 8px}
+.r14 .r20-cardbody .mini{color:#526679;font-size:11px;line-height:1.45}
+.r14 .r20-theory,.r14 .r20-example{padding:10px;border-radius:8px;margin:9px 0}
+.r14 .r20-theory{background:var(--concept-bg);border:1px solid var(--concept-edge)}
+.r14 .r20-theory>b,.r14 .r20-example>b{font-size:12px;letter-spacing:.01em;color:var(--concept-dark)}
+.r14 .r20-example{background:#f4f7fa;border:1px solid #dbe4eb}
+.r14 .r20-theory p,.r14 .r20-example p{margin:5px 0 0}
+.r14 .r20-context{margin:11px 0;padding:8px 10px;background:#f9fbfd;border:1px solid #dce6ee;border-radius:9px}
+.r14 .r20-context-label{display:block;font-size:11px;font-weight:800;letter-spacing:.055em;text-transform:uppercase;color:#42566c;margin:0 0 6px}
+.r14 .r20-terms{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.r14 .r20-term{display:inline-flex;align-items:center;gap:6px;font-size:13px;line-height:1.25;border-radius:7px;background:var(--concept-bg);color:var(--concept-dark);border:1px solid var(--concept-edge);font-weight:750;padding:6px 9px;white-space:normal;text-align:left;cursor:help}
+.r14 .r20-term:hover,.r14 .r20-term:focus-visible{background:#fff;border-color:var(--concept);outline:2px solid var(--concept);outline-offset:1px}
+.r14 .r20-info{width:15px;height:15px;flex:0 0 15px;border-radius:50%;background:var(--concept-dark);color:white;display:grid;place-items:center;font-size:10px;font-weight:850}
+#r14pop .r20-popbody{font-size:14px;line-height:1.55;color:#253a50}
+#r14pop .r20-pophead{padding:0 26px 9px 0;border-bottom:3px solid var(--concept)}
+#r14pop .r20-pophead h4{font-size:21px;font-weight:850;color:var(--concept-dark);margin:0 0 5px;line-height:1.3}
+#r14pop .r20-meaning{font-weight:750;color:#203953;margin:10px 0}
+#r14pop .r20-popblock{margin-top:10px}
+#r14pop .r20-popblock>b,#r14pop .r20-popexample>b{color:var(--concept-dark);font-size:12px}
+#r14pop .r20-popblock p,#r14pop .r20-popexample p{margin:4px 0;line-height:1.5}
+#r14pop .r20-popexample{background:var(--concept-bg);border:1px solid var(--concept-edge);border-radius:9px;margin-top:10px;padding:10px}
+#r14pop .r20-popsource{font-size:11px;line-height:1.45;color:#4d6176;margin:9px 0 0}
+.r14 .r20-worked{display:grid;gap:12px}
+.r14 .r20-worked-card{background:#fff;border:1px solid #d7e1eb;border-radius:12px;padding:14px}
+.r14 .r20-worked-card h4{margin:0 0 5px;color:#243e59;font-size:20px}
+.r14 .r20-equation{display:flex;gap:9px;align-items:center;justify-content:center;flex-wrap:wrap;padding:13px;background:#f0f4f8;border-radius:11px;margin:12px 0}
+.r14 .r20-equation>span{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:100px;background:#3459a3;color:#fff;border-radius:10px;padding:11px;text-align:center}
+.r14 .r20-equation>span:nth-of-type(2){background:#14796d}
+.r14 .r20-equation>span.r20-eqresult{background:#583286}
+.r14 .r20-equation>span.r20-seriesmale{background:#364b10}
+.r14 .r20-equation>span.r20-seriesfemale{background:#92350f}
+.r14 .r20-equation b{font-size:clamp(25px,4vw,37px);line-height:1.1;font-variant-numeric:tabular-nums}
+.r14 .r20-equation small{font-size:12px;font-weight:650;margin-top:6px;color:#fff}
+.r14 .r20-equation>strong{font-size:19px;color:#20364c}
+@media(max-width:620px){.r14 .r20-cards{grid-template-columns:1fr;padding:0 9px 9px}.r14 .r20-grouphead{padding:11px}.r14 .r20-grouphead b{font-size:16px}.r14 .r20-grouphead small{font-size:11px}.r14 .r20-groupcount{font-size:11px;padding:6px}.r14 .r20-equation>span{min-width:78px;padding:9px}.r14 .r20-equation{gap:7px;padding:8px}}
+</style><style>.r21-discovery{border-top:5px solid #4338ca!important;background:#fff!important}
+.r21-kicker{font-weight:800;text-transform:uppercase;letter-spacing:.09em;font-size:.76rem;color:#4338ca;margin-bottom:5px}
+.r21-discovery h3,.r21-passage h4{color:#14233d!important;margin:0 0 8px}
+.r21-demo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 10px}
+.r21-claim{--r21-accent:#1d4ed8;--r21-tint:#eff6ff;--r21-edge:#b4cdfb}
+.r21-evidence{--r21-accent:#0f766e;--r21-tint:#ecfdf5;--r21-edge:#a0ddcf}
+.r21-support{--r21-accent:#6d28d9;--r21-tint:#f5f0ff;--r21-edge:#d3bdf7}
+.r21-demo,.r21-analysis{background:var(--r21-tint);border:1px solid var(--r21-edge);border-radius:13px;border-top:4px solid var(--r21-accent);padding:14px;color:#17263a}
+.r21-demo-head{text-align:center;display:grid;gap:2px;color:var(--r21-accent)}
+.r21-demo-head b{font-size:1.05rem}.r21-demo-head span{font-size:.79rem;font-weight:650}
+.r21-definition{font-size:.9rem;text-align:center;min-height:2.8em;margin:10px 0;line-height:1.4}
+.r21-demotext{padding:10px 0 0;border-top:1px solid var(--r21-edge);margin:0;font-weight:590}
+.r21-limitation{background:#fff7e5;border-left:4px solid #b45309;padding:11px 15px;border-radius:8px;color:#78350f;margin:14px 0 20px}
+.r21-practice-head{margin:23px 0 12px}.r21-practice-head p{margin:0}
+.r21-passage{--r21-theme:#155e75;--r21-wash:#effbff;background:#fff;border:1px solid #ccd9e6;border-top:4px solid var(--r21-theme);border-radius:15px;margin:16px 0;padding:16px;box-shadow:0 4px 12px #1e293b09}
+.r21-theme-tech{--r21-theme:#9a3412;--r21-wash:#fff5ec}
+.r21-theme-study{--r21-theme:#4338ca;--r21-wash:#f2f0ff}
+.r21-passage-head{display:flex;align-items:center;gap:12px;justify-content:space-between}
+.r21-passage-head h4{margin:0;color:var(--r21-theme)!important;font-size:1.12rem}
+.r21-reset{font-size:.78rem!important;padding:6px 12px!important;background:#fff!important;color:#334155!important;border:1px solid #c6d2df!important}
+.r21-paragraph{background:var(--r21-wash);padding:15px;border-radius:11px;line-height:1.85;color:#17263a}
+.r21-snum{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#e2e8f0;color:#334155;width:23px;height:23px;flex:0 0 23px;font-size:.75rem;font-weight:800;vertical-align:middle}
+.r21-sentence{padding:11px 0;border-bottom:1px solid #e3eaf1}
+.r21-sentence:last-child{border-bottom:0}
+.r21-sentence-text{display:flex;gap:9px;align-items:flex-start;font-weight:550;color:#17263a}
+.r21-choices{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0 32px}
+.r21-role{border:1px solid var(--r21-edge)!important;background:var(--r21-tint)!important;color:var(--r21-accent)!important;border-radius:9px!important;font-weight:720!important;font-size:.85rem!important;padding:8px 14px!important;text-align:center;min-height:40px}
+.r21-role:hover,.r21-role:focus-visible{outline:2px solid var(--r21-accent);outline-offset:1px}
+.r21-role.r21-right{background:#d1fae5!important;color:#065f46!important;border:2px solid #15803d!important}
+.r21-role.r21-wrong{background:#fef2f2!important;color:#991b1b!important;border:2px solid #b91c1c!important}
+.r21-feedback:empty{display:none}.r21-feedback{padding:11px 13px;margin:10px 0;border-radius:9px;line-height:1.5}
+.r21-feedback p{margin:5px 0 0}.r21-feedback.r21-ok{color:#14532d;background:#edfcf2;border-left:4px solid #15803d}
+.r21-feedback.r21-bad{color:#7f1d1d;background:#fff1f2;border-left:4px solid #b91c1c}
+.r21-analysis{padding:9px 12px;margin:7px 0;border-top-width:1px;border-left:4px solid var(--r21-accent)}.r21-analysis b{color:var(--r21-accent)}.r21-analysis p{margin:4px 0}
+.r21-passage-foot .rsource{margin-top:8px}
+.r21-transfer{background:#f3f0ff;color:#27234e;border-radius:12px;padding:16px;margin-top:20px;border:1px solid #d9cff7}
+.r21-transfer>b{font-size:1.1rem;color:#4338ca}.r21-transfer p{margin:6px 0 12px}
+.r21-next{display:flex;justify-content:center;margin-top:14px}
+.r21-reminder{display:flex;align-items:center;justify-content:space-between;gap:14px;background:#edf6ff;border:1px solid #b8d4f7;border-radius:12px;padding:13px 15px;margin:12px 0;color:#163764}
+.r21-reminder p{margin:4px 0 0}.r21-reminder button{white-space:normal;flex:0 0 auto;color:#1e40af!important;border-color:#a7c6ed!important}
+.r21-revision{background:#fff;border-radius:7px;padding:9px 11px;color:#21364e;margin-top:8px!important}
+@media(max-width:720px){.r21-demo-grid{grid-template-columns:1fr}.r21-definition{min-height:0}.r21-passage{padding:12px}.r21-choices{margin-left:0}.r21-reminder{align-items:flex-start;flex-direction:column}.r21-paragraph{padding:12px}}
+</style><style>
+/* R22 — English-first, Vietnamese-supported disclosure cards */
+.r14 .r18-phrase>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0;min-height:28px}
+.r14 .r18-phrase>summary strong{flex:1;min-width:0;overflow-wrap:anywhere}
+.r14 .r18-phrase>summary::after{flex:0 0 auto;color:var(--lang-dark);font-size:16px;font-weight:800}
+.r14 .r20-card>summary::after{display:none}
+.r14 .r22-meaning{border-radius:8px;padding:10px 12px;margin:4px 0 12px;background:#f1f5f9;border:1px solid #d9e3ee;color:#243b53}
+.r14 .r22-meaning>b{display:block;font-size:12px;line-height:1.4;color:#41556e}
+.r14 .r22-meaning>p{margin:4px 0 0;font-size:14px;line-height:1.5;font-weight:600;color:#243b53}
 </style></head><body><header><div class="eyebrow">Perspectives 3 · Unit 03 · Release 02</div><h1>Faster, Higher, Stronger</h1><p>Explore achievements. Think critically. Make progress.</p></header><nav class="topbar" id="nav"></nav><main id="app"></main><script>
 
 const R6_RECAPS = {"A": {"name": "Achievements & Determiners", "label": "3A · pp. 34–35", "palette": "rose", "rules": [["Articles", "Use a/an for a non-specific singular countable noun (choose by sound); the for an identifiable noun; Ø for general plural or uncountable nouns."], ["Quantifiers", "Many / a few / few + plural countable nouns; much / a little / little + uncountable nouns. Some, any, no, enough and a lot of work with both."], ["Other determiners", "This/that/these/those specify a noun; my/her/their show possession; each/every + singular noun. Most athletes vs. most of the athletes."], ["Listening & speaking", "Identify the athlete, achievement and reason for admiration. Support your opinion with a specific example."]], "examples": [["Articles · a / an", "I admire <mark>an athlete</mark> who is also <mark>a role model</mark> for young people."], ["Articles · the", "She won a medal; <mark>the medal</mark> was the result of years of hard work."], ["Zero article", "<mark>Athletes</mark> need <mark>determination</mark> to overcome difficulties."], ["Countable quantities", "<mark>Many</mark> athletes win <mark>a few</mark> medals, but <mark>few</mark> become world champions."], ["Uncountable quantities", "Some young athletes have <mark>little</mark> support but make the most of <mark>a little</mark> free time."], ["Both noun types", "Do they have <mark>enough</mark> time and <mark>enough</mark> opportunities to train?"], ["Other determiners", "<mark>These</mark> athletes inspire us through <mark>their</mark> achievements, and <mark>every</mark> athlete has a story."], ["Listening → speaking", "In Track 11, Luca admires Rossi for <mark>his</mark> achievements and humility."]]}, "B": {"name": "Olympic Gold & My Perspective", "label": "3B · pp. 36–37", "palette": "gold", "rules": [["Main idea", "The article contrasts taking part with winning and questions whether elite sporting success is worth its cost."], ["Contextual synonyms", "Elite = top; set up = establish; choose = select; financial support = funding; achieve targets = meet objectives; huge amounts = huge sums (of money)."], ["Claims & evidence", "Separate reported facts from opinions. Explain what each piece of evidence supports or challenges; do not assume a reported figure proves every claim."], ["Speaking", "Direct answer → reason → example or explanation. Acknowledge an opposing view and make a recommendation when appropriate."]], "examples": [["Main idea", "The article asks whether <mark>taking part</mark> has become less important than winning."], ["Contextual synonyms", "Some governments spend <mark>huge sums of money</mark> on <mark>elite (top) athletes</mark>."], ["Word choice", "A country may <mark>establish</mark> a system to <mark>select</mark> talented young athletes."], ["Reported evidence", "According to the article, UK athletes who fail to <mark>meet their objectives</mark> may lose their <mark>funding</mark>."], ["Trade-offs", "Investment in elite sports may come <mark>at the expense of</mark> community sports facilities."], ["Opinion + reason", "<mark>In my view,</mark> local sports clubs deserve more support because they can encourage regular exercise."], ["Counterargument", "<mark>However,</mark> successful athletes can also inspire young people to participate in sports."], ["Recommendation", "Governments should <mark>strike a balance between</mark> supporting talented athletes and providing accessible sports facilities."]]}, "C": {"name": "Comparisons & Small Improvements", "label": "3C · pp. 38–39", "palette": "teal", "rules": [["Compare quality & action", "Short adjective + -er / longer adjective + more; comparative adverbs such as harder, more carefully. Use than when naming the second item."], ["Superlatives & equality", "The + -est / the most; (not) as + adjective or adverb + as. Irregular: good/well → better → best; bad/badly → worse → worst."], ["Compare degree & quantity", "Slightly / a bit = small difference; much / far / a lot = large difference. Fewer + plural countable nouns; less + uncountable nouns; more with both."], ["Linked change & pronunciation", "The + comparative, the + comparative connects changes. Link final consonant sounds to following vowels in connected speech."], ["Reading → speaking", "The cycling text describes many small improvements, including sleep and hygiene. Explain a realistic improvement plan: problem → changes → expected results."]], "examples": [["Comparative adjective", "Modern bicycles are <mark>far more aerodynamic than</mark> older bicycles."], ["Comparative adverb", "We can train <mark>more intelligently</mark> instead of simply training harder."], ["Superlative", "For me, getting enough sleep is one of <mark>the most important</mark> ways to improve my performance."], ["Equality & inequality", "I am <mark>not as confident as</mark> I would like to be when speaking English."], ["Small & large differences", "I speak <mark>slightly more clearly</mark> now, but I want to become <mark>much more fluent</mark>."], ["Quantities · recycle 3A", "I will spend <mark>less time</mark> on distractions and make <mark>fewer mistakes</mark> through regular practice."], ["Linked change", "<mark>The more</mark> regularly I practice, <mark>the better</mark> I become at it."], ["Connected speech · transfer", "Small changes can help us get <mark>better‿at‿it</mark> and achieve more realistic goals."]]}};
@@ -572,7 +683,7 @@ function r14WordBody(v,full=false){let [l,w,p,ipa,en,vn,ex,syn,opp,fam,phr]=v;re
 let r14Pop=null,r14Anchor=null,r14Pinned=false,r14CloseTimer=null;
 function r14Hide(){clearTimeout(r14CloseTimer);if(r14Pop)r14Pop.hidden=true;r14Anchor=null;r14Pinned=false}
 function r14Position(){if(!r14Pop||r14Pop.hidden||!r14Anchor)return;const a=r14Anchor.getBoundingClientRect(),w=r14Pop.offsetWidth,h=r14Pop.offsetHeight;let x=Math.min(innerWidth-w-12,Math.max(12,a.left+a.width/2-w/2)),y=a.bottom+8;if(y+h>innerHeight-12)y=a.top-h-8;if(y<12)y=Math.min(Math.max(12,a.bottom+8),Math.max(12,innerHeight-h-12));r14Pop.style.left=x+'px';r14Pop.style.top=y+'px'}
-function r14Open(a,pin){clearTimeout(r14CloseTimer);const v=R14VOC.find(v=>v[1]===a.dataset.r14word);if(!v)return;if(r14Pinned&&!pin)return;if(pin&&r14Anchor===a&&r14Pinned){r14Hide();return}r14Anchor=a;r14Pinned=pin;if(!r14Pop){r14Pop=document.createElement('aside');r14Pop.id='r14pop';r14Pop.setAttribute('role','dialog');r14Pop.addEventListener('pointerenter',()=>clearTimeout(r14CloseTimer));r14Pop.addEventListener('pointerleave',()=>{if(!r14Pinned)r14CloseTimer=setTimeout(r14Hide,400)});document.body.append(r14Pop)}r14Pop.innerHTML='<button type="button" class="popclose" aria-label="Close vocabulary" onclick="r14Hide()">×</button>'+r14WordBody(v);r14Pop.hidden=false;r14Position()}
+function r14Open(a,pin){clearTimeout(r14CloseTimer);const key=a.dataset.r14word;const c=key.startsWith('stat:')?R20_CONCEPT_BY_ID[key.slice(5)]:null;const v=c?null:R14VOC.find(v=>v[1]===key);if(!v&&!c)return;if(r14Pinned&&!pin)return;if(pin&&r14Anchor===a&&r14Pinned){r14Hide();return}r14Anchor=a;r14Pinned=pin;if(!r14Pop){r14Pop=document.createElement('aside');r14Pop.id='r14pop';r14Pop.setAttribute('role','dialog');r14Pop.addEventListener('pointerenter',()=>clearTimeout(r14CloseTimer));r14Pop.addEventListener('pointerleave',()=>{if(!r14Pinned)r14CloseTimer=setTimeout(r14Hide,400)});document.body.append(r14Pop)}r14Pop.innerHTML='<button type="button" class="popclose" aria-label="Close explanation" onclick="r14Hide()">×</button>'+(c?r20ConceptBody(c):r14WordBody(v));r14Pop.hidden=false;r14Position()}
 document.addEventListener('pointerover',ev=>{let a=ev.target.closest('[data-r14word]');if(a&&ev.pointerType==='mouse'&&!a.contains(ev.relatedTarget))r14Open(a,false)});
 document.addEventListener('pointerout',ev=>{let a=ev.target.closest('[data-r14word]');if(a&&!a.contains(ev.relatedTarget)&&!r14Pinned)r14CloseTimer=setTimeout(r14Hide,420)});
 document.addEventListener('click',ev=>{let a=ev.target.closest('[data-r14word]');if(a){ev.preventDefault();r14Open(a,true)}else if(!ev.target.closest('#r14pop')&&r14Pinned)r14Hide()});
@@ -754,7 +865,72 @@ function r14PuzzleContent(l){let m=r14Models[l],order=r14Order[l];return '<p>Rea
 function r14PuzzleRefresh(l){el('r14puzzle').innerHTML=r14PuzzleContent(l)}function r14Pick(l,i){r14Order[l].push(i);r14PuzzleRefresh(l)}function r14Undo(l){r14Order[l].pop();r14PuzzleRefresh(l)}function r14Reset(l){r14Order[l]=[];r14PuzzleRefresh(l)}function r14CheckOrder(l){let o=r14Order[l];el('r14orderfeedback').textContent=o.length!==r14Models[l].length?'Select all seven sentences first.':o.every((x,i)=>x===i)?'Correct — this follows the suggested logical sequence.':'Compare your sequence with the suggested structure. Discuss any alternate order that still makes sense.'}
 function r14Outline(l,labels){return '<div class="outline14">'+labels.map((x,i)=>'<div class="rbox"><h4>'+e(x)+'</h4>'+r14Text(l+'-outline-'+state.student+'-'+i,'Keywords…',2)+'</div>').join('')+'</div>'}
 function r14Speaking(){return r14Hero('3D · Speaking studio','Build an evidence-based argument','Use your own words to answer a big question. Support each claim and evaluate the evidence.')+r14Panel('Model reconstruction · over 100 words',r14Puzzle('D'),'Teacher-created model; facts based on Epstein’s talk and Unit 3 role-model and comparison tasks.')+r14Panel('Your speaking mission','<p><b>Are athletes today really better than athletes in the past?</b> Speak for 1–2 minutes. Include two examples from the talk and a personal viewpoint.</p>'+studentBar()+r14Outline('D',['Position','Factor 1 + specific evidence','Factor 2 + specific evidence','Limitation + conclusion'])+details('Idea bank',ul(['Technology: surfaces, cycling equipment.','Body type: sport-specific physical proportions.','Mindset: changing expectations and sustained effort.','Fairness: different times, rules, opportunities and conditions.']))+details('Language bank',r14Terms(['evidence','contribute to','attribute to','persuasive','make a difference'])+ul(['One important factor is…','For example, the speaker explains that…','Compared with… / far more…','This suggests that… However, …','Overall, I believe…']))+'<div class="rnote">Partner: ask “How do you know?” and “Could there be another explanation?” Respond with evidence, not just opinion.</div>'+r14Text('D-speaking-'+state.student,'Draft your argument (optional)…',5),'Teacher-created speaking transfer; connect 3B reasoning and 3C comparison language.')+r14Panel('Challenge · optional homework','<p>Choose a sport you enjoy. Find how it has changed, compare records today and 50 years ago if reliable records are available, and explain possible reasons. Cite source and date; distinguish an observation from an explanation.</p>','Adapted from Student’s Book p. 41, Challenge.')}
-function r14LeadE(){return r14Hero('3E · Lead-in','What can data really tell us?','In 3D, evidence supported a claim about athletes. In 3E, use survey data to support a claim about people’s habits.')+r14Panel('From athletic performance to academic performance','<p>Athletes investigate what helps them improve. What learning methods do you find most helpful? What evidence would we need to investigate students’ preferences?</p><div class="row">'+btn('Explore the study-habits survey',"go('E','Survey Lab')") +btn('Learn how to describe data',"go('E','Data Language Lab')",'rprimary')+'</div>','Teacher-created bridge: Unit 3D → 3E.')+r14Panel('Quick check · claim or evidence?',r14MC('“Most students enjoy team sports.” Is this a claim or evidence?',['A claim','Evidence'],0,'It is a claim. We need survey results to support it.')+r14MC('“Six out of eight students chose soccer.” Is this a claim or evidence?',['A claim','Recorded data'],1,'If accurately collected, the count is evidence about those eight students.')+r14MC('Can we conclude that every student in the school prefers soccer?',['Yes','No'],1,'Eight students do not represent the whole school. Describe only the surveyed group.'), 'Teacher-created examples, linked to 3D Evidence Board.')+r14Conn('From TED evidence to survey evidence','3D p. 41, Activity 6: match examples to claims. A survey works similarly: <b>claim → data → interpretation → limitation</b>.', [['3D · Evidence Board',"go('D','Evidence Board')"]])+r14Panel('Ask your partner','<p>Which activities have you done in the last two weeks? What would you like to ask a larger group?</p>'+r14Map('survey',r14Maps.E[0][1])+r14Support('Choose one topic and make it answerable.','What is your favorite free-time activity? Each person chooses one of six options.'),'Adapted from p. 42, Activity 3.')}
+// R21 — Claim, Evidence and Supporting Reasoning
+const R21_ROLES={
+ claim:{label:'Claim',vn:'luận điểm',definition:'What is the main idea or conclusion?'},
+ evidence:{label:'Evidence',vn:'dẫn chứng',definition:'What fact, figure or observation supports it?'},
+ support:{label:'Supporting reasoning',vn:'lập luận bổ trợ',definition:'How does the evidence support the claim?'}
+};
+const R21_PASSAGES=[
+ {title:'Yoga participation',source:'Source: Perspectives 3, p. 43, Activity 8 · Sports Participation by Gender.',theme:'sport',sentences:[
+ ['claim','Women made up the majority of yoga participants in the chart.','This is the main finding about the group shown.'],
+ ['evidence','The chart shows that 82.5% of yoga participants were female.','This is a specific figure taken from the chart.'],
+ ['support','As 82.5% is well above half, the female share was the larger one.','This explains why the figure supports the claim.']
+ ]},
+ {title:'Running on different surfaces',source:'Source: Unit 3D · TED Talk by David Epstein; Activity 4–5, supplied script (paraphrased estimate, not a new race result).',theme:'tech',sentences:[
+ ['evidence','Epstein estimates that, on the same surface as Bolt, Owens would have been within one stride of him rather than fourteen feet behind.','This is a specific estimate presented in the talk. It is not a measured race result.'],
+ ['claim','Differences in running surfaces may affect athletic performance.','This is the central argument that the estimate helps support.'],
+ ['support','The smaller estimated gap suggests that track conditions may explain part of the difference between the two runners.','This links the estimate to the argument without claiming that the surface explains everything.']
+ ]},
+ {title:'How students prefer to learn',source:'Source: 3E Survey Lab · simulated study-habits dataset (20 fictional respondents; not real class results).',theme:'study',sentences:[
+ ['evidence','In a simulated survey of 20 students, seven chose videos, five chose vocabulary practice, and fewer chose each of the other options.','These are the recorded counts in the simulated dataset.'],
+ ['support','Seven is the highest count, so videos ranked first among the available options.','This interprets the counts and explains their relevance to the finding.'],
+ ['claim','Watching videos was therefore the most popular learning option in this sample.','This is the conclusion about preferences in this sample, not about learning effectiveness.']
+ ]}
+];
+function r21RoleLabel(k){return R21_ROLES[k].label}
+function r21Discovery(){
+ const demo=[['claim','The male and female shares of health and fitness participants were almost equal.'],['evidence','The chart shows 51% male and 49% female.'],['support','The shares differ by only two percentage points, explaining why they are almost equal.']];
+ const cards=demo.map(([k,t])=>'<div class="r21-demo r21-'+k+'"><div class="r21-demo-head"><b>'+e(r21RoleLabel(k))+'</b><span>'+e(R21_ROLES[k].vn)+'</span></div><p class="r21-definition">'+e(R21_ROLES[k].definition)+'</p><p class="r21-demotext">'+e(t)+'</p></div>').join('');
+ return '<section class="rpanel r21-discovery"><div class="r21-kicker">3E · Before reading the graph</div><h3>Claim, Evidence &amp; Supporting Reasoning</h3><p>Compare the three functions of a sentence. Evidence gives us the facts; reasoning connects those facts to a claim.</p><div class="r21-demo-grid">'+cards+'</div><p class="rsource">Worked example: Perspectives 3, p. 43, Activity 8 · Health and fitness (51% / 49%).</p><div class="r21-limitation"><b>Remember the limit.</b> These percentages describe the gender shares within one activity, not how many men or women in the general population exercise.</div><div class="r21-practice-head"><h3>Practice · Who does what?</h3><p>Read each mini-paragraph. Take turns choosing the function of each numbered sentence. Explain your choice to your partner before selecting. The order of the roles changes.</p></div>'+R21_PASSAGES.map(r21Passage).join('')+'<div class="r21-transfer"><b>Speaking challenge</b><p>Choose one passage. In your own words, connect its claim to the evidence using <strong>because</strong> or <strong>this suggests that</strong>. Your partner asks: “Does the evidence support the whole claim?”</p>'+details('Hint','<p>I think the claim is supported because the data show… This suggests that… However, we do not know…</p>')+details('Simple example','<p>The claim about yoga is supported because 82.5% is more than half.</p>')+details('Reveal improved answer (B1+)','<p>The chart shows that women accounted for 82.5% of yoga participants. This supports the claim that women made up the majority. However, we cannot conclude that most women in the population do yoga.</p>')+'<div class="r21-next">'+btn('Continue to Read Data →',"go('E','Read Data')",'rprimary')+'</div></div></section>';
+}
+function r21Passage(p,i){
+ let title='Paragraph '+(i+1)+' · '+p.title;
+ return '<article class="r21-passage r21-theme-'+p.theme+'"><div class="r21-passage-head"><h4>'+e(title)+'</h4><button type="button" class="r21-reset" onclick="r21Reset(this)">Reset</button></div><p class="r21-paragraph">'+p.sentences.map((x,j)=>'<span class="r21-snum">'+(j+1)+'</span> '+e(x[1])).join(' ')+'</p><div class="r21-sentences">'+p.sentences.map((x,j)=>'<div class="r21-sentence" data-correct="'+x[0]+'" data-why="'+attr(x[2])+'"><div class="r21-sentence-text"><span class="r21-snum">'+(j+1)+'</span><span>Sentence '+(j+1)+'</span></div><div class="r21-choices" role="group" aria-label="Choose the function of sentence '+(j+1)+'">'+Object.entries(R21_ROLES).map(([k,r])=>'<button type="button" class="r21-role r21-'+k+'" data-choice="'+k+'" aria-pressed="false" onclick="r21Classify(this)">'+e(r.label)+'</button>').join('')+'</div><div class="r21-feedback" aria-live="polite"></div></div>').join('')+'</div><div class="r21-passage-foot"><p class="rsource">'+e(p.source)+'</p>'+details('Reveal full analysis',p.sentences.map((x,j)=>'<div class="r21-analysis r21-'+x[0]+'"><b>Sentence '+(j+1)+' · '+e(r21RoleLabel(x[0]))+'</b><p>'+e(x[2])+'</p></div>').join(''))+'</div></article>';
+}
+function r21Classify(b){
+ const row=b.closest('.r21-sentence'),picked=b.dataset.choice,key=row.dataset.correct,ok=picked===key;
+ row.querySelectorAll('button').forEach(x=>{x.classList.remove('r21-right','r21-wrong');x.setAttribute('aria-pressed',String(x===b))});
+ b.classList.add(ok?'r21-right':'r21-wrong');
+ if(ok) row.dataset.answeredRole=key; else delete row.dataset.answeredRole;
+ const f=row.querySelector('.r21-feedback');
+ f.className='r21-feedback '+(ok?'r21-ok':'r21-bad');
+ f.innerHTML='<b>'+e(ok?'Correct · '+r21RoleLabel(key):'Not quite · this is '+r21RoleLabel(key))+'</b><p>'+e(row.dataset.why)+'</p>'+(ok?'':'<p>Try selecting the correct role now.</p>');
+}
+function r21Reset(b){
+ const p=b.closest('.r21-passage');
+ p.querySelectorAll('.r21-sentence').forEach(row=>{delete row.dataset.answeredRole;row.querySelectorAll('button').forEach(x=>{x.classList.remove('r21-right','r21-wrong');x.setAttribute('aria-pressed','false')});const f=row.querySelector('.r21-feedback');f.className='r21-feedback';f.innerHTML=''});
+ p.querySelectorAll('details').forEach(d=>d.open=false);
+}
+const R21_EX2=[
+ ['Category mismatch / inaccurate proportion','The graph shows health and fitness, not gym use specifically. The bar is also below one fifth (20%).','The health and fitness category was below 20%; gym use was not reported separately.'],
+ ['Overgeneralization','Swimming and diving have the longest bar in this chart, but the survey covers activities in the previous month, not general popularity everywhere or over time.','Swimming and diving had the highest reported participation among the activities shown during the previous month.'],
+ ['Misreading a proportion','One in twenty equals 5%, which is approximately the golf bar in the graph. The claim matches the group and time period shown.','About one in twenty respondents played golf in the month before the survey.'],
+ ['Unsupported assumption','The chart records biking from place to place; it does not say why people biked or whether they were travelling to work.','The chart reports biking from place to place, but does not identify commuting to work.'],
+ ['Insufficient time-period evidence','The chart covers one month. To support a claim about seasonal change, we would need comparable results from different seasons.','The chart shows participation over one month; it does not establish seasonal change.']
+];
+function r21Ex2Reminder(){return '<div class="r21-reminder"><div><b>Before choosing S or NS</b><p>Find the evidence. Does it match the claim’s category, quantity, group and time period? Not supported does not necessarily mean false.</p></div>'+btn('Review Claim & Evidence',"go('E','Lead-in')")+'</div>'}
+function r21ClaimMC(x,i){
+ return '<div class="rquestion r21-claim-mc" data-correct="'+x[1]+'" data-ex2="'+i+'"><p><strong>'+e((i+1)+'. '+x[0])+'</strong></p><div class="rchoices" role="group" aria-label="Supported or not supported">'+['Supported (S)','Not supported (NS)'].map((o,j)=>'<button type="button" aria-pressed="false" data-idx="'+j+'" onclick="r21ClaimAnswer(this)">'+e(o)+'</button>').join('')+'</div><div class="r21-feedback" aria-live="polite"></div></div>';
+}
+function r21ClaimAnswer(b){
+ const c=b.closest('.r21-claim-mc'),correct=Number(c.dataset.correct),ok=Number(b.dataset.idx)===correct,d=R21_EX2[Number(c.dataset.ex2)];
+ c.querySelectorAll('button').forEach(x=>{x.classList.remove('right','wrong');x.setAttribute('aria-pressed',String(x===b))});b.classList.add(ok?'right':'wrong');
+ const f=c.querySelector('.r21-feedback');f.className='r21-feedback '+(ok?'r21-ok':'r21-bad');
+ f.innerHTML='<b>'+e((ok?'Correct':'Not quite')+' · '+(correct===0?'Supported (S)':'Not supported (NS)'))+'</b>'+(!ok?'<p><strong>Reasoning error:</strong> '+e(d[0])+'.</p>':'')+'<p><strong>Evidence and reasoning:</strong> '+e(d[1])+'</p><p class="r21-revision"><strong>Evidence-based statement:</strong> '+e(d[2])+'</p>';
+}
+
+function r14LeadE(){return r14Hero('3E · Lead-in','What can data really tell us?','In 3D, evidence supported a claim about athletes. In 3E, use survey data to support a claim about people’s habits.')+r21Discovery()+r14Panel('From athletic performance to academic performance','<p>Athletes investigate what helps them improve. What learning methods do you find most helpful? What evidence would we need to investigate students’ preferences?</p><div class="row">'+btn('Explore the study-habits survey',"go('E','Survey Lab')") +btn('Learn how to describe data',"go('E','Data Language Lab')",'rprimary')+'</div>','Teacher-created bridge: Unit 3D → 3E.')+r14Panel('Quick check · claim or evidence?',r14MC('“Most students enjoy team sports.” Is this a claim or evidence?',['A claim','Evidence'],0,'It is a claim. We need survey results to support it.')+r14MC('“Six out of eight students chose soccer.” Is this a claim or evidence?',['A claim','Recorded data'],1,'If accurately collected, the count is evidence about those eight students.')+r14MC('Can we conclude that every student in the school prefers soccer?',['Yes','No'],1,'Eight students do not represent the whole school. Describe only the surveyed group.'), 'Teacher-created examples, linked to 3D Evidence Board.')+r14Conn('From TED evidence to survey evidence','3D p. 41, Activity 6: match examples to claims. A survey works similarly: <b>claim → data → interpretation → limitation</b>.', [['3D · Evidence Board',"go('D','Evidence Board')"]])+r14Panel('Ask your partner','<p>Which activities have you done in the last two weeks? What would you like to ask a larger group?</p>'+r14Map('survey',r14Maps.E[0][1])+r14Support('Choose one topic and make it answerable.','What is your favorite free-time activity? Each person chooses one of six options.'),'Adapted from p. 42, Activity 3.')}
 const r14E2=[
 ['One fifth of those surveyed used a gym in the month before the survey.',1,'The graph shows “health and fitness,” not gym use specifically, and the bar is below 20%.'],
 ['Swimming and diving are the most popular sports.',1,'They have the longest bar among the activities shown, but the official key marks this claim not supported: one survey of the previous month does not prove they are generally the most popular sports.'],
@@ -768,7 +944,52 @@ const r14E7=[
 ['65% of those surveyed would do more sports if they had more free time.','a significant majority'],
 ['74% of respondents play fewer sports now than they did five years ago.','just under three-quarters'],
 ['96% of the people I spoke to recognize the importance of exercise.','the vast majority']];
-function r14ReadE(){return r14Hero('3E · pp. 42–43','Read the data, not your assumptions','Use figures to determine what the graph actually supports.')+r14Panel('Activity 1 · Look at the graph','<p>Work in pairs. The bar graph shows which sports people did during the previous month. What surprises you? What might be different where you live?</p><img class="sourceimg" style="width:min(100%,460px);display:block;margin:12px auto" src="'+R14IMG.graph+'" alt="Original bar graph: sports participated in during the last month">'+r14Support('Compare the longest and shortest bars and explain a possible local difference.','Swimming and diving have the longest bar among the categories shown. Soccer might be more common in my area, but we would need local data to check.')+r14Source('E','Open full original Student’s Book spread'),'Student’s Book p. 42, Activity 1; original graph from the supplied page (UK Department for Culture, Media and Sport).')+r14Panel('Activity 2 · Supported or not supported?',r14E2.map((x,i)=>r14MC((i+1)+'. '+x[0],['Supported (S)','Not supported (NS)'],x[1],x[2])).join(''),'p. 42 · supplied official key: NS, NS, S, NS, NS.')+r14Conn('Quantifiers and comparisons','3A pp. 34–35: use <b>many / much / a few / a little / most</b>. 3C p. 38: distinguish countable and uncountable nouns, compare results with <b>more / fewer / less</b>.', [['3A · Grammar',"go('A','Grammar')"],['3C · Grammar',"go('C','Grammar')"]])+r14Panel('Activity 7 · Describe statistics','<p>Replace each percentage with the most appropriate phrase.</p>'+r14E7.map((x,i)=>r14MC((i+1)+'. '+x[0],r14E7.map(v=>v[1]),i,'The supplied answer is “'+x[1]+'.”')).join('')+r14Terms(r14E7.map(x=>x[1])),'p. 43, Activity 7; official answer key. Approximate expressions communicate scale; exact percentages are useful when precision matters.')}
+function r14ReadE(){return r14Hero('3E · pp. 42–43','Read the data, not your assumptions','Use figures to determine what the graph actually supports.')+r14Panel('Activity 1 · Look at the graph','<p>Work in pairs. The bar graph shows which sports people did during the previous month. What surprises you? What might be different where you live?</p><img class="sourceimg" style="width:min(100%,460px);display:block;margin:12px auto" src="'+R14IMG.graph+'" alt="Original bar graph: sports participated in during the last month">'+r20Terms(['bar-chart','axis','percentage','fraction','trend'])+r14Support('Compare the longest and shortest bars and explain a possible local difference.','Swimming and diving have the longest bar among the categories shown. Soccer might be more common in my area, but we would need local data to check.')+r14Source('E','Open full original Student’s Book spread'),'Student’s Book p. 42, Activity 1; original graph from the supplied page (UK Department for Culture, Media and Sport).')+r14Panel('Activity 2 · Supported or not supported?',r20Terms(['claim-evidence','finding','limitation'])+r21Ex2Reminder()+r14E2.map(r21ClaimMC).join(''),'p. 42 · supplied official key: NS, NS, S, NS, NS.')+r14Conn('Quantifiers and comparisons','3A pp. 34–35: use <b>many / much / a few / a little / most</b>. 3C p. 38: distinguish countable and uncountable nouns, compare results with <b>more / fewer / less</b>.', [['3A · Grammar',"go('A','Grammar')"],['3C · Grammar',"go('C','Grammar')"]])+r14Panel('Activity 7 · Describe statistics','<p>Replace each percentage with the most appropriate phrase.</p>'+r14E7.map((x,i)=>r14MC((i+1)+'. '+x[0],r14E7.map(v=>v[1]),i,'The supplied answer is “'+x[1]+'.”')).join('')+r14Terms(r14E7.map(x=>x[1])),'p. 43, Activity 7; official answer key. Approximate expressions communicate scale; exact percentages are useful when precision matters.')}
+// R20 — data concepts, theory plus Unit 3 examples. All examples explicitly sourced.
+const R20_CONCEPTS=[
+ {id:'survey',group:'collect',term:'Survey',pos:'noun',vn:'khảo sát',def:'A systematic way to collect information by asking people questions.',rule:'Use a clear question and define who will answer it. A single-choice question has one answer per respondent.',example:'In Activity 3, students choose a question and at least six response options before interviewing people.',source:'Student’s Book p. 42, Activities 3–4.'},
+ {id:'respondent',group:'collect',term:'Respondent',pos:'noun',vn:'người trả lời khảo sát',def:'A person who answers a survey question.',rule:'Count each respondent once in a single-choice survey. The respondents are the people who actually answered.',example:'In the simulated English-learning survey, 20 respondents each chose one method.',source:'Unit 3E Survey Lab · simulated practice, not real student survey data.'},
+ {id:'population',group:'collect',term:'Population',pos:'noun',vn:'tổng thể nghiên cứu',def:'The complete group that a researcher wants to understand.',rule:'The population is the target group, not automatically the people who answered.',example:'If your research question concerns all Grade 9 students at your school, those students form the target population. Bi and Trí alone would not be that whole population.',source:'Teacher-created extension of p. 42, Activities 3–4.'},
+ {id:'sample',group:'collect',term:'Sample',pos:'noun',vn:'mẫu khảo sát',def:'The group selected from a population for a study.',rule:'A sample is not necessarily representative of the entire population. Describe who was included.',example:'The Writing Bank report describes a sample of 50 people aged 13–55. It does not establish that they represent everyone.',source:'Writing Bank p. 150, linked to 3E Activity 5.'},
+ {id:'sample-size',group:'collect',term:'Sample size (n)',pos:'noun phrase',vn:'cỡ mẫu (số người trong mẫu)',def:'The number of people or observations included in a sample.',rule:'Report n before comparing percentages. Small samples can make results sensitive to one additional response.',example:'The Writing Bank sample contains 50 people (n = 50). Our simulated English-learning sample contains 20 responses (n = 20).',source:'Writing Bank p. 150; 3E Survey Lab (simulated).'},
+ {id:'representative',group:'collect',term:'Representative sample',pos:'noun phrase',vn:'mẫu có tính đại diện',def:'A sample that adequately reflects the population of interest.',rule:'Size alone does not guarantee representativeness; how participants are selected also matters.',example:'A survey of just Bi and Trí can reveal their preferences, but it cannot represent all Grade 9 students.',source:'Teacher-created extension of p. 42, Activities 3–4.'},
+ {id:'frequency',group:'calculate',term:'Frequency (count)',pos:'noun phrase',vn:'tần số (số lượt quan sát)',def:'The number of times a particular response or category occurs.',rule:'For a single-choice question, add the category counts to get the total number of valid responses.',example:'Seven of the 20 simulated respondents chose watching English videos. The frequency for that choice is 7.',source:'3E Survey Lab · simulated English-learning data.'},
+ {id:'numerator',group:'calculate',term:'Numerator',pos:'noun',vn:'tử số',def:'The top number in a fraction; in a survey it can be the count for one category.',rule:'Numerator = count with the chosen characteristic.',example:'In 7/20, 7 is the numerator: the seven simulated respondents who selected videos.',source:'3E Survey Lab · simulated English-learning data.'},
+ {id:'denominator',group:'calculate',term:'Denominator',pos:'noun',vn:'mẫu số',def:'The bottom number in a fraction; it is the total of the relevant group.',rule:'Always ask “out of how many?” before interpreting percentages. Different groups can have different denominators.',example:'90.8% in the soccer row means 90.8% of soccer participants were male. The denominator is all soccer participants, not all men or all survey respondents; the actual count is not provided.',source:'Student’s Book p. 43, Activity 8.'},
+ {id:'proportion',group:'calculate',term:'Proportion',pos:'noun',vn:'tỷ lệ (phần so với tổng thể)',def:'A part of a whole expressed as a fraction, decimal or percentage.',rule:'Proportion = category count ÷ total. It is between 0 and 1 as a decimal.',example:'The simulated video-learning group has proportion 7/20 = 0.35, which is 35%.',source:'3E Survey Lab · simulated English-learning data.'},
+ {id:'percentage',group:'calculate',term:'Percentage',pos:'noun',vn:'tỷ lệ phần trăm',def:'A proportion expressed out of 100.',rule:'Percentage = (count ÷ total) × 100. The percent sign (%) means “per hundred.”',example:'Seven out of twenty simulated respondents = (7 ÷ 20) × 100 = 35%.',source:'3E Survey Lab · simulated English-learning data.'},
+ {id:'percentage-point',group:'calculate',term:'Percentage point (pp)',pos:'noun phrase',vn:'điểm phần trăm',def:'A unit used to describe the absolute difference between two percentages.',rule:'Subtract the percentages. Do not call a percentage-point difference a percent change.',example:'In health and fitness, 51% were male and 49% female. The male share was 2 percentage points higher (51 − 49 = 2 pp).',source:'Student’s Book p. 43, Activity 8.'},
+ {id:'fraction',group:'calculate',term:'Fraction / ratio',pos:'noun phrase',vn:'phân số / tỷ số',def:'A fraction represents a part of a whole; a ratio compares quantities.',rule:'One in twenty = 1/20 = 5%. In context, “one in” describes a part of a group.',example:'Activity 2 states that approximately one in twenty people surveyed played golf in the previous month.',source:'Student’s Book p. 42, Activity 2, statement 3; graph approximately 5%.'},
+ {id:'approximation',group:'calculate',term:'Approximation',pos:'noun',vn:'số gần đúng; cách diễn đạt xấp xỉ',def:'A close value or expression rather than a precise number.',rule:'Use roughly, approximately, almost, just over or just under only when the direction and amount match.',example:'35% is roughly a third; 48% is almost half; 74% is just under three-quarters.',source:'Student’s Book p. 43, Activity 7 and writing strategy.'},
+ {id:'bar-chart',group:'read',term:'Bar chart',pos:'noun phrase',vn:'biểu đồ cột / thanh',def:'A chart with rectangular bars whose lengths show the values of categories.',rule:'Compare bar lengths on the same scale. Read the unit and category labels before drawing a conclusion.',example:'The p. 42 graph shows participation percentages in different sports during a previous month. It does not measure athletic ability.',source:'Student’s Book p. 42, Activities 1–2.'},
+ {id:'stacked-chart',group:'read',term:'100% stacked bar chart',pos:'noun phrase',vn:'biểu đồ thanh chồng 100%',def:'A chart where each bar represents a whole group and its segments show the shares of categories.',rule:'The segments add up to 100% in each bar. Equal total bar lengths do not mean equal numbers of participants.',example:'The soccer bar has 90.8% male and 9.2% female participants. The yoga bar has 17.5% male and 82.5% female participants. Both bars total 100%, but the participant counts are not known.',source:'Student’s Book p. 43, Activity 8.'},
+ {id:'legend',group:'read',term:'Legend / key',pos:'noun phrase',vn:'chú giải màu sắc / ký hiệu',def:'The guide that explains what colors or symbols in a chart represent.',rule:'Identify the series using its legend; color alone is not a data value.',example:'In the p. 43 stacked chart, green represents male participants and orange represents female participants.',source:'Student’s Book p. 43, Activity 8.'},
+ {id:'axis',group:'read',term:'Axis / scale',pos:'noun phrase',vn:'trục / thang đo',def:'An axis is a chart’s reference line; its scale shows how numerical values are spaced.',rule:'Check the label, unit and interval. A longer bar is meaningful only relative to the same scale.',example:'The p. 42 graph uses a horizontal percentage scale. The bars show percentages, not numbers of people.',source:'Student’s Book p. 42, Activities 1–2.'},
+ {id:'majority',group:'read',term:'Majority / minority',pos:'noun phrase',vn:'đa số / thiểu số',def:'A majority is more than half of a group. A minority is less than half.',rule:'The most popular option need not be a majority; it may simply have the largest share.',example:'Videos were the largest category in the simulated survey (35%), but 35% is not a majority. In the textbook, 65% is described as a significant majority.',source:'3E simulated Survey Lab; Student’s Book p. 43, Activity 7.'},
+ {id:'distribution',group:'read',term:'Distribution',pos:'noun',vn:'phân bố dữ liệu',def:'The way observations or responses are spread across categories or values.',rule:'Look for the largest, smallest, similar or equal shares instead of listing every value.',example:'Reading and grammar each received 2/20 responses (10%) in the simulated survey, so those two categories had equal shares.',source:'3E Survey Lab · simulated English-learning data.'},
+ {id:'trend',group:'read',term:'Trend / snapshot',pos:'noun phrase',vn:'xu hướng / hình ảnh tại một thời điểm',def:'A trend is a pattern of change over time. A snapshot describes a particular period.',rule:'A single time period cannot establish an increase or decrease over time.',example:'The p. 42 graph reports what people did during the previous month. It cannot establish whether swimming became more popular over several years.',source:'Student’s Book p. 42, Activity 2; statement 5 illustrates scope.'},
+ {id:'finding',group:'evaluate',term:'Finding',pos:'noun',vn:'phát hiện / kết quả rút ra từ dữ liệu',def:'An observation or result supported by the data collected.',rule:'State a clear fact and include a relevant number. Separate the finding from your explanation.',example:'The female share of yoga participants was the highest female share shown, at 82.5%. That is a finding, not an explanation of why people chose yoga.',source:'Student’s Book p. 43, Activity 8.'},
+ {id:'claim-evidence',group:'evaluate',term:'Claim & evidence',pos:'noun phrase',vn:'luận điểm và bằng chứng',def:'A claim is a statement; evidence is information that supports or challenges it.',rule:'Check whether the data actually support the claim, rather than assuming a relationship.',example:'The claim “women made up more than half of yoga participants” is supported by 82.5%. The claim “women are better at yoga” is not supported by this chart.',source:'Student’s Book p. 42, Activity 2 and p. 43, Activity 8; links to 3D Evidence Board.'},
+ {id:'self-report',group:'evaluate',term:'Self-reported data',pos:'noun phrase',vn:'dữ liệu do người tham gia tự khai báo',def:'Information that respondents report about their own behaviour, experiences or opinions.',rule:'A stated preference is not the same as an objectively measured learning outcome.',example:'Choosing videos as the most helpful learning method describes what the respondent says, not a measured improvement in their test score.',source:'3E Survey Lab · simulated English-learning question.'},
+ {id:'limitation',group:'evaluate',term:'Limitation',pos:'noun',vn:'hạn chế của dữ liệu / nghiên cứu',def:'A feature of a study or its data that restricts what can be concluded.',rule:'Explain what information is missing or which groups cannot be represented.',example:'The p. 43 chart gives percentages but does not provide the total number of participants in each sport. We cannot compare absolute counts using it.',source:'Student’s Book p. 43, Activity 8.'},
+ {id:'causation',group:'evaluate',term:'Association vs. causation',pos:'noun phrase',vn:'mối liên hệ và quan hệ nhân quả',def:'An association is a relationship between variables; causation means one factor produces a change in another.',rule:'A survey or an observed difference alone usually cannot establish cause. Consider competing explanations.',example:'In the 3D hypothetical race comparison, B’s time was 12.0 s and A’s was 12.4 s, but they had different shoes, tracks and training. We cannot isolate the cause of the difference.',source:'Unit 3D Pair Mission · teacher-created hypothetical data; transfer to 3E.'}
+];
+const R20_CONCEPT_BY_ID=Object.fromEntries(R20_CONCEPTS.map(c=>[c.id,c]));
+const R20_GROUPS=[
+ ['collect','Collect & define the sample','Who answered? Who do we want to understand?'],
+ ['calculate','Calculate & express quantities','What does the number mean, and how do we calculate it?'],
+ ['read','Read & compare the chart','Which patterns are shown? What can we compare?'],
+ ['evaluate','Evaluate & report the evidence','What is a supported finding, and what is not?']
+];
+function r20ConceptBody(c){return '<div class="r20-popbody r20-'+c.group+'"><div class="r20-pophead"><h4>'+e(c.term)+'</h4><span class="r20-pos">'+e(c.pos)+'</span></div><p class="r20-meaning">'+e(c.vn)+'</p><div class="r20-popblock"><b>Meaning</b><p>'+e(c.def)+'</p></div><div class="r20-popblock"><b>How it works</b><p>'+e(c.rule)+'</p></div><div class="r20-popexample"><b>Unit 3 example</b><p>'+e(c.example)+'</p></div><p class="r20-popsource">'+e(c.source)+'</p></div>'}
+function r20Term(id){const c=R20_CONCEPT_BY_ID[id];return c?'<button type="button" class="rterm r20-term r20-'+c.group+'" data-r14word="stat:'+attr(id)+'" aria-label="'+attr('Explain '+c.term)+'"><span>'+e(c.term)+'</span><span class="r20-info" aria-hidden="true">i</span></button>':''}
+function r20Terms(ids){return '<div class="r20-context"><span class="r20-context-label">Key concepts</span><div class="r20-terms">'+ids.map(r20Term).join('')+'</div></div>'}
+function r20Card(c){return '<details class="r20-card r20-'+c.group+'"><summary><span class="r20-title"><b>'+e(c.term)+'</b><span class="r20-pos">'+e(c.pos)+'</span></span><span class="r20-expand" aria-hidden="true">⌄</span></summary><div class="r20-cardbody"><p>'+e(c.def)+'</p><div class="r22-meaning"><b>Vietnamese meaning</b><p lang="vi">'+e(c.vn)+'</p></div><div class="r20-theory"><b>How it works</b><p>'+e(c.rule)+'</p></div><div class="r20-example"><b>Unit 3 example</b><p>'+e(c.example)+'</p></div><p class="mini">'+e(c.source)+'</p></div></details>'}
+function r20WorkedExamples(){return '<div class="r20-worked"><div class="r20-worked-card"><h4>From count to percentage</h4><p class="mini">3E Survey Lab · simulated sample of 20</p><div class="r20-equation"><span><b>7</b><small>Numerator</small></span><strong>÷</strong><span><b>20</b><small>Denominator</small></span><strong>× 100 =</strong><span class="r20-eqresult"><b>35%</b><small>Percentage</small></span></div><p><b>Say it:</b> Seven out of twenty respondents chose videos. They accounted for 35% of the simulated sample.</p>'+r20Terms(['numerator','denominator','proportion','percentage'])+'</div><div class="r20-worked-card"><h4>From percentages to a difference</h4><p class="mini">3E p. 43 · health and fitness</p><div class="r20-equation"><span class="r20-seriesmale"><b>51%</b><small>Male share</small></span><strong>−</strong><span class="r20-seriesfemale"><b>49%</b><small>Female share</small></span><strong>=</strong><span class="r20-eqresult"><b>2 pp</b><small>Percentage points</small></span></div><p><b>Say it:</b> The male share was 2 percentage points higher than the female share. The figures were almost equal.</p>'+r20Terms(['percentage','percentage-point','approximation'])+'</div></div>'}
+function r20Glossary(){
+ const check=r14MC('In the simulated survey, 7 out of 20 students chose videos. What is 20?',['Numerator','Denominator / sample size','Percentage point'],1,'The total number of valid responses is 20; 7 is the numerator.')+r14MC('Is the most popular category, at 35%, a majority?',['Yes','No'],1,'A majority is more than 50%. The largest category can have less than half of all responses.')+r14MC('What does the 2-point gap between 51% and 49% represent?',['2 percentage points','A 2% relative increase','Two people'],0,'Subtracting two percentages gives an absolute difference in percentage points; the chart does not give counts.')+r14MC('Can the p. 42 previous-month chart prove a long-term trend?',['Yes, the longest bar indicates a growing trend','No, it describes only one period'],1,'A trend requires evidence across more than one time point.')+r14MC('Can our simulated preferences prove which English-learning method works best?',['Yes','No'],1,'Preferences are self-reported. A simulated survey does not measure actual improvement.');
+ return r14Panel('Data Concepts Glossary','<p>Open a term whenever you need it. Focus on what the numbers measure, not just their meaning in Vietnamese.</p><div class="r20-groups">'+R20_GROUPS.map(g=>'<details class="r20-group r20-'+g[0]+'"><summary class="r20-grouphead"><span><b>'+e(g[1])+'</b><small>'+e(g[2])+'</small></span><span class="r20-groupcount">'+R20_CONCEPTS.filter(c=>c.group===g[0]).length+' terms</span></summary><div class="r20-cards">'+R20_CONCEPTS.filter(c=>c.group===g[0]).map(r20Card).join('')+'</div></details>').join('')+'</div>'+details('Show two worked examples · understand the calculation',r20WorkedExamples())+details('Quick concept check · 5 questions',check),'Definitions and explanations are teacher-created. Examples identify their source: Student’s Book pp. 42–43, Writing Bank p. 150, Unit 3D or simulated Survey Lab data.')}
+
 // R18 — Unit 3E academic data language and visual, source-based data lab.
 const R18_METHOD_COLORS=['#2563eb','#0d827a','#8b48b7','#c46518','#b93e71','#4f55a7'];
 const R18_STUDY={mode:'academic',question:'Which activity do you find most helpful for improving your English?',opts:['Watching English videos','Learning vocabulary','Speaking practice','Reading English texts','Grammar exercises','AI learning tools'],counts:[7,5,3,2,2,1]};
@@ -822,10 +1043,10 @@ const R18_MODEL=[
  ['Overall pattern','finding','Overall, the gender balance differed considerably across activities.'],
  ['Limitation','limit','However, the chart does not show why these differences occurred or how many people participated in each sport.']
 ];
-function r18GenderChart(){return '<div class="r18-chart"><div class="r18-charthead"><div><h4>Sports Participation by Gender</h4><p>Percentage within each activity · select a row to practise describing it.</p></div><div class="r18-legend"><span><i style="background:#668224"></i> Male</span><span><i style="background:#d96623"></i> Female</span></div></div><div class="r18-chartrows">'+R18_GENDER.map((x,i)=>'<button type="button" class="r18-gender-row" aria-pressed="false" aria-label="'+attr(x[0]+': male '+x[1]+' percent, female '+x[2]+' percent')+'" onclick="r18SelectSport(this,'+i+')"><span class="r18-sport">'+e(x[0])+'</span><span class="r18-stack" aria-hidden="true"><span class="r18-male" style="width:'+x[1]+'%"></span><span class="r18-female" style="width:'+x[2]+'%"></span></span><span class="r18-exact"><b class="r18-male-text">'+x[1]+'%</b><b class="r18-female-text">'+x[2]+'%</b></span></button>').join('')+'</div><div id="r18-row-task" class="r18-row-task" aria-live="polite">Choose an activity. Read both figures, then compare them using a complete sentence.</div><p class="mini">Source: Perspectives 3, p. 43, Activity 8; original chart credited to UK Department for Culture, Media and Sport. Male and female figures are the shares of participants in each activity, not participation rates for all men or women.</p></div>'}
+function r18GenderChart(){return '<div class="r18-chart"><div class="r18-charthead"><div><h4>Sports Participation by Gender</h4><p>Percentage within each activity · select a row to practise describing it.</p></div><div class="r18-legend"><span><i style="background:#668224"></i> Male</span><span><i style="background:#d96623"></i> Female</span></div></div>'+r20Terms(['stacked-chart','legend','denominator','proportion','percentage-point'])+'<div class="r18-chartrows">'+R18_GENDER.map((x,i)=>'<button type="button" class="r18-gender-row" aria-pressed="false" aria-label="'+attr(x[0]+': male '+x[1]+' percent, female '+x[2]+' percent')+'" onclick="r18SelectSport(this,'+i+')"><span class="r18-sport">'+e(x[0])+'</span><span class="r18-stack" aria-hidden="true"><span class="r18-male" style="width:'+x[1]+'%"></span><span class="r18-female" style="width:'+x[2]+'%"></span></span><span class="r18-exact"><b class="r18-male-text">'+x[1]+'%</b><b class="r18-female-text">'+x[2]+'%</b></span></button>').join('')+'</div><div id="r18-row-task" class="r18-row-task" aria-live="polite">Choose an activity. Read both figures, then compare them using a complete sentence.</div><p class="mini">Source: Perspectives 3, p. 43, Activity 8; original chart credited to UK Department for Culture, Media and Sport. Male and female figures are the shares of participants in each activity, not participation rates for all men or women.</p></div>'}
 function r18SelectSport(b,i){let x=R18_GENDER[i],target=el('r18-row-task');b.closest('.r18-chart').querySelectorAll('.r18-gender-row').forEach(n=>n.setAttribute('aria-pressed',String(n===b)));if(!target)return;let diff=Math.round(Math.abs(x[1]-x[2])*10)/10;let greater=x[1]>x[2]?'male':'female';target.innerHTML='<h4>'+e(x[0])+'</h4><div class="r18-metrics"><div class="r18-male-metric"><b>'+x[1]+'%</b><span>Male share</span></div><div class="r18-female-metric"><b>'+x[2]+'%</b><span>Female share</span></div></div><p><b>Say it:</b> Which share is larger? How large is the gap?</p>'+r18Support('row-'+i,'<p>Use “accounted for,” “whereas,” or “percentage points.”</p>','<p>In '+e(x[0].toLowerCase())+', '+x[1]+'% of the participants were male and '+x[2]+'% were female.</p>','<p>For '+e(x[0].toLowerCase())+', men accounted for <b>'+x[1]+'%</b> of participants, whereas women made up <b>'+x[2]+'%</b>. The '+greater+' share was higher by '+diff+' percentage points.</p>')}
 function r18Support(id,hint,simple,model){return r16Support('r18-'+id,hint,simple,model)}
-function r18LanguageGroup(g){return '<section class="r18-langgroup r18-'+g.tone+'"><div class="r18-langhead"><h4>'+e(g.title)+'</h4><p>'+e(g.focus)+'</p></div><div class="r18-langcards">'+g.phrases.map(x=>'<details class="r18-phrase"><summary><strong>'+e(x[0])+'</strong><span class="r18-gloss">'+e(x[1])+'</span></summary><div class="r18-phrasebody"><p><b>Example</b></p><p>'+e(x[2])+'</p><p class="mini">'+e(x[3])+'</p></div></details>').join('')+'</div></section>'}
+function r18LanguageGroup(g){return '<section class="r18-langgroup r18-'+g.tone+'"><div class="r18-langhead"><h4>'+e(g.title)+'</h4><p>'+e(g.focus)+'</p></div><div class="r18-langcards">'+g.phrases.map(x=>'<details class="r18-phrase"><summary><strong>'+e(x[0])+'</strong></summary><div class="r18-phrasebody"><div class="r22-meaning"><b>Vietnamese meaning</b><p lang="vi">'+e(x[1])+'</p></div><p><b>Example</b></p><p>'+e(x[2])+'</p><p class="mini">'+e(x[3])+'</p></div></details>').join('')+'</div></section>'}
 function r18PercentageCards(){return '<div class="r18-percent-grid">'+r14E7.map((x,i)=>{let value=x[0].match(/^\d+%/)[0];let colors=['#b93e71','#a36210','#8b48b7','#2563eb','#0d827a','#347044'];return '<details class="r18-percent" style="--pct:'+colors[i]+'"><summary><span>'+value+'</span><small>Reveal expression</small></summary><div class="r18-percent-body"><strong>'+e(x[1])+'</strong><p>'+e(x[0].replace(/^\d+%/,x[1].charAt(0).toUpperCase()+x[1].slice(1)))+'</p></div></details>'}).join('')+'</div>'}
 function r18HighlightText(text){
  const groups=[['method','The chart presents|The data are shown'],['finding','The most noticeable finding is that|Overall'],['quantity','accounted for|made up'],['compare','compared with|In contrast|while|almost equal|respectively'],['add','Another interesting finding is that'],['limit','However|does not show']];
@@ -836,11 +1057,11 @@ function r18HighlightText(text){
 }
 function r18ModelHighlight(){const markers=[['method','Introduction & unit'],['finding','Main finding'],['compare','Contrast / comparison'],['add','Additional finding'],['limit','Limitation']];return '<div class="r18-model-key">'+markers.map(x=>'<span class="r18-'+x[0]+'">'+e(x[1])+'</span>').join('')+'</div><div class="r18-model">'+R18_MODEL.map(x=>'<p class="r18-model-line r18-'+x[1]+'"><b>'+e(x[0])+'</b><span>'+r18HighlightText(x[2])+'</span></p>').join('')+'</div>'}
 function r18SourceModel(){let m=R18_MODEL.map(x=>[x[0],x[2]]);r14Models.EData=m;r14Order.EData??=[];r14Shuf.EData=[4,2,6,0,5,1,3];return r14Puzzle('EData')+details('Reveal language functions in the report',r18ModelHighlight())}
-function r18DataLab(){return r14Hero('3E · Academic language','Data Language Lab','Read the graph → describe the number → compare → interpret → report. Use language that matches the evidence.')+
+function r18DataLab(){return r14Hero('3E · Academic language','Data Language Lab','Read the graph → describe the number → compare → interpret → report. Use language that matches the evidence.')+r20Glossary()+
 r14Panel('Step 1 · Read before you describe','<div class="r18-process">'+[['Title','What is being measured?'],['Unit','What do the numbers mean?'],['Group','Who is included?'],['Scope','What is not shown?']].map(x=>'<div><b>'+x[0]+'</b><span>'+x[1]+'</span></div>').join('')+'</div>'+r18GenderChart()+r14MC('What does 90.8% mean in the soccer row?',['90.8% of soccer participants were male.','90.8% of all men played soccer.','90.8% of all survey respondents played soccer.'],0,'The denominator is the number of soccer participants, not all men or all respondents.')+r14MC('Can we calculate the total number of yoga participants from this chart?',['Yes','No'],1,'The chart gives percentages within each activity but not the underlying counts.'),'Chart and figures: p. 43, Activity 8. Questions are teacher-created.')+
 r14Panel('Step 2 · Academic phrase bank','<p>Each group has a purpose. Open a phrase to see an English example using data from the textbook; the Vietnamese gloss supports meaning only.</p>'+R18_LANGUAGE.map(r18LanguageGroup).join('')+r14Conn('Language from earlier lessons','Use quantifiers from 3A, comparisons from 3C, and evidence reasoning from 3D.',['A','C','D'].map((l,i)=>[i===0?'3A · Grammar':i===1?'3C · Grammar':'3D · Evidence Board',"go('"+l+"','"+(i===2?'Evidence Board':'Grammar')+"')"])),'Useful Language p. 42, Writing Strategy p. 43, Activities 6–8 and Writing Bank p. 150. Each extension is identified.')+
-r14Panel('Step 3 · Percentage challenge','<p>Say the approximate expression before opening each card. Then read the full sentence aloud.</p>'+r18PercentageCards()+r14MC('Which expression best describes 48%?',['Almost half','A clear majority','Just over half'],0,'48% is slightly less than 50%.')+r14MC('51% versus 49%: what is the absolute difference?',['2 percentage points','Two times as many','49 percentage points'],0,'Subtract the shares: 51 − 49 = 2 percentage points.'),'Original figures and expressions: p. 43, Activity 7. Additional questions are teacher-created.')+
-r14Panel('Step 4 · Build accurate comparison sentences','<p>Use the chart in Step 1. First answer without help, then open the support.</p><div class="r18-practice"><h4>Compare soccer and yoga.</h4><p>Male shares: soccer 90.8% · yoga 17.5%. Female shares: soccer 9.2% · yoga 82.5%.</p>'+r18Support('comparison','<p>Compare the same share across two activities or contrast the male and female shares within each activity.</p><p>Men accounted for …, while …</p>','<p>Most soccer participants were male, but most yoga participants were female.</p>','<p>Men accounted for 90.8% of soccer participants, whereas women made up 82.5% of yoga participants. This illustrates a marked difference in gender balance between the two activities.</p>')+'</div><div class="r18-practice"><h4>Describe a near balance.</h4><p>Health and fitness: 51% male, 49% female.</p>'+r18Support('balance','<p>Use “just over half,” “almost equal” or “respectively.”</p>','<p>Just over half of the participants were male, and almost half were female.</p>','<p>The male and female shares were almost equal, at 51% and 49% respectively, with a difference of only 2 percentage points.</p>')+'</div><div class="r18-practice"><h4>Evaluate an interpretation.</h4><p>“Women are naturally better at yoga because 82.5% of yoga participants were female.” What is wrong with this claim?</p>'+r18Support('limit','<p>Does the chart measure ability, interest, or the gender share among participants?</p>','<p>The chart shows the share of women in yoga, not their ability.</p>','<p>Although women made up 82.5% of yoga participants, the chart does not measure their ability or explain why they chose yoga. Therefore, the claim is not supported by the data.</p>')+'</div>','Examples based on p. 43, Activity 8, with teacher-created practice.')+
+r14Panel('Step 3 · Percentage challenge','<p>Say the approximate expression before opening each card. Then read the full sentence aloud.</p>'+r20Terms(['approximation','fraction','majority','percentage-point'])+r18PercentageCards()+r14MC('Which expression best describes 48%?',['Almost half','A clear majority','Just over half'],0,'48% is slightly less than 50%.')+r14MC('51% versus 49%: what is the absolute difference?',['2 percentage points','Two times as many','49 percentage points'],0,'Subtract the shares: 51 − 49 = 2 percentage points.'),'Original figures and expressions: p. 43, Activity 7. Additional questions are teacher-created.')+
+r14Panel('Step 4 · Build accurate comparison sentences','<p>Use the chart in Step 1. First answer without help, then open the support.</p>'+r20Terms(['percentage-point','denominator','claim-evidence','causation'])+'<div class="r18-practice"><h4>Compare soccer and yoga.</h4><p>Male shares: soccer 90.8% · yoga 17.5%. Female shares: soccer 9.2% · yoga 82.5%.</p>'+r18Support('comparison','<p>Compare the same share across two activities or contrast the male and female shares within each activity.</p><p>Men accounted for …, while …</p>','<p>Most soccer participants were male, but most yoga participants were female.</p>','<p>Men accounted for 90.8% of soccer participants, whereas women made up 82.5% of yoga participants. This illustrates a marked difference in gender balance between the two activities.</p>')+'</div><div class="r18-practice"><h4>Describe a near balance.</h4><p>Health and fitness: 51% male, 49% female.</p>'+r18Support('balance','<p>Use “just over half,” “almost equal” or “respectively.”</p>','<p>Just over half of the participants were male, and almost half were female.</p>','<p>The male and female shares were almost equal, at 51% and 49% respectively, with a difference of only 2 percentage points.</p>')+'</div><div class="r18-practice"><h4>Evaluate an interpretation.</h4><p>“Women are naturally better at yoga because 82.5% of yoga participants were female.” What is wrong with this claim?</p>'+r18Support('limit','<p>Does the chart measure ability, interest, or the gender share among participants?</p>','<p>The chart shows the share of women in yoga, not their ability.</p>','<p>Although women made up 82.5% of yoga participants, the chart does not measure their ability or explain why they chose yoga. Therefore, the claim is not supported by the data.</p>')+'</div>','Examples based on p. 43, Activity 8, with teacher-created practice.')+
 r14Panel('Step 5 · Model report · over 100 words','<p>Reconstruct the sample using the logical sequence. Then identify the role of each sentence. The model describes actual figures from the textbook, not an invented survey.</p>'+r18SourceModel(),'Original classroom model based on the chart in p. 43, Activity 8; not the published Writing Bank report.')+
 r14Panel('Step 6 · Independent mini-checkup','<p>Compare the male and female shares for <b>golf (86% / 14%)</b> and <b>swimming and diving (42.7% / 57.3%)</b>. Write or say three sentences: one exact figure, one comparison, and one cautious interpretation or limitation.</p>'+studentBar()+r14Text('E-data-checkup-'+state.student,'Our data show…',4)+r18Support('checkup','<p>Use “accounted for,” “whereas” and “however.” Think about what the chart cannot tell us.</p>','<p>Men made up 86% of golf participants. In swimming and diving, more participants were female than male. We do not know why.</p>','<p>Men accounted for 86% of golf participants, whereas the male share in swimming and diving was only 42.7%. Women made up 57.3% of swimming and diving participants. However, these figures describe the gender balance, not the reasons people chose each activity.</p>')+'<div class="rnote"><b>Next:</b> use the same six language functions to investigate students’ English learning preferences.</div>'+btn('Open Survey Lab',"go('E','Survey Lab')",'rprimary'),'Teacher-created independent practice based on textbook figures.')}
 function r18DVisual(){return '<div class="r18-evidence-visual"><div class="r18-case r18-running"><h4>Case 1 · Running conditions</h4><div class="r18-case-grid"><div><strong>1936</strong><span>Owens’s world record</span></div><div><strong>100 m</strong><span>Race distance</span></div><div><strong>14 ft</strong><span>Estimated gap behind Bolt</span></div><div class="r18-result"><strong>1 stride</strong><span>Estimated gap on comparable surfaces</span></div></div><p>What does this comparison suggest about the effect of technology?</p></div><div class="r18-case r18-cycling"><h4>Case 2 · Cycling equipment</h4><div class="r18-case-grid"><div><strong>1972</strong><span>Merckx’s hour record</span></div><div><strong>~5 miles</strong><span>Improvement shown before equipment rule changes</span></div><div><strong>2000</strong><span>Equipment rules changed</span></div><div class="r18-result"><strong>883 ft</strong><span>Extra distance compared with Merckx afterwards</span></div></div><p>How did the rule change make comparisons more meaningful?</p></div><p class="mini">Figures from p. 40, Activity 5 and the supplied TED script. The running gap is a modeled comparison, not the result of an actual race between Owens and Bolt.</p></div>'}
@@ -857,16 +1078,16 @@ if(!r14Survey||!Array.isArray(r14Survey.opts)||r14Survey.opts.length!==6||!Array
 function r14SurveySave(){note('E-survey-json',JSON.stringify(r14Survey));r14SurveyChart()}
 function r14SurveyChange(i,key,val){if(key==='counts')r14Survey.counts[i]=Math.max(0,Math.min(10000,Math.floor(Number(val)||0)));else r14Survey.opts[i]=val;r14SurveySave()}
 function r14SurveyReset(mode){r14Survey=JSON.parse(JSON.stringify(mode==='simulated'?r14Default:R18_STUDY));r14Survey.mode=mode;if(mode==='real')r14Survey.counts=[0,0,0,0,0,0];r14SurveySave();render()}
-function r14SurveyChart(){let target=el('r14chart');if(!target)return;let n=r14Survey.counts.reduce((a,b)=>a+b,0),max=Math.max(...r14Survey.counts),fmt=x=>n?(x/n*100).toFixed(1).replace(/\.0$/,'')+'%':'—';target.innerHTML='<div class="row between"><b>'+e(r18DatasetName(r14Survey.mode))+'</b><span class="pill">n = '+n+'</span></div><p>'+e(r14Survey.question)+'</p><div class="r18-study-chart">'+r14Survey.counts.map((x,i)=>'<div class="r18-studybar" style="--series:'+R18_METHOD_COLORS[i]+'"><span class="r18-studybar-label"><i></i>'+e(r14Survey.opts[i]||'Option '+(i+1))+'</span><div class="r18-study-track"><span style="width:'+(n?x/n*100:0)+'%"></span></div><span class="r18-study-value">'+fmt(x)+'<small>'+x+' / '+n+'</small></span></div>').join('')+'</div><p class="mini">'+(!n?'Add response counts to calculate percentages.':'Percentages = count ÷ total × 100. Rounded percentages may not add up to exactly 100%.')+'</p>'+r18SurveySummary();let h=el('r14findings');if(h)h.innerHTML=!n?'<p>No responses yet.</p>':'<p><b>Largest count:</b> '+r14Survey.opts.filter((_,i)=>r14Survey.counts[i]===max).map(e).join(' / ')+' ('+max+'/'+n+' · '+fmt(max)+').</p><p><b>Smallest count:</b> '+r14Survey.opts.filter((_,i)=>r14Survey.counts[i]===Math.min(...r14Survey.counts)).map(e).join(' / ')+' ('+Math.min(...r14Survey.counts)+'/'+n+').</p><p>State the sample before describing the findings. A small classroom sample is not representative of the whole school.</p>'}
+function r14SurveyChart(){let target=el('r14chart');if(!target)return;let n=r14Survey.counts.reduce((a,b)=>a+b,0),max=Math.max(...r14Survey.counts),fmt=x=>n?(x/n*100).toFixed(1).replace(/\.0$/,'')+'%':'—';target.innerHTML='<div class="row between"><b>'+e(r18DatasetName(r14Survey.mode))+'</b><span class="pill">n = '+n+'</span></div><p>'+e(r14Survey.question)+'</p><div class="r18-study-chart">'+r14Survey.counts.map((x,i)=>'<div class="r18-studybar" style="--series:'+R18_METHOD_COLORS[i]+'"><span class="r18-studybar-label"><i></i>'+e(r14Survey.opts[i]||'Option '+(i+1))+'</span><div class="r18-study-track"><span style="width:'+(n?x/n*100:0)+'%"></span></div><span class="r18-study-value">'+fmt(x)+'<small>'+x+' / '+n+'</small></span></div>').join('')+'</div><p class="mini">'+(!n?'Add response counts to calculate percentages.':'Percentages = count ÷ total × 100. Rounded percentages may not add up to exactly 100%.')+'</p>'+r18SurveySummary()+r20Terms(['sample-size','frequency','numerator','denominator','percentage','distribution','majority']);let h=el('r14findings');if(h)h.innerHTML=!n?'<p>No responses yet.</p>':'<p><b>Largest count:</b> '+r14Survey.opts.filter((_,i)=>r14Survey.counts[i]===max).map(e).join(' / ')+' ('+max+'/'+n+' · '+fmt(max)+').</p><p><b>Smallest count:</b> '+r14Survey.opts.filter((_,i)=>r14Survey.counts[i]===Math.min(...r14Survey.counts)).map(e).join(' / ')+' ('+Math.min(...r14Survey.counts)+'/'+n+').</p><p>State the sample before describing the findings. A small classroom sample is not representative of the whole school.</p>'}
 
-function r14SurveyLab(){return r14Hero('3E · Pair mission','Survey Lab','One student interviews and records. The other checks counts and interprets results. Swap roles, then present together.')+r14Panel('Activities 3–4 · Create and conduct a survey','<div class="rgrid"><div class="rpeer"><h3>Bi · Interviewer</h3><p>Ask the question clearly and capture one response per person.</p></div><div class="rpeer tri"><h3>Trí · Data analyst</h3><p>Check the total, calculate proportions and look for patterns.</p></div></div><p>Choose a book topic (free-time activities, favorite movie type or college subjects), investigate English learning preferences, or design a related question. Use at least six options and one answer per respondent.</p>'+r18SurveyChooser()+'<p class="mini">For multiple-choice surveys, use a separate tally and denominator for each item.</p><label><b>Your question</b><input style="width:100%;padding:10px;border:1px solid #bccad4;border-radius:9px" value="'+attr(r14Survey.question)+'" oninput="r14Survey.question=this.value;r14SurveySave()"></label><div class="rbox"><div class="splot"><b>Response option</b><b>Count</b></div>'+r14Survey.opts.map((x,i)=>'<div class="splot r18-input-row" style="--series:'+R18_METHOD_COLORS[i]+'"><input aria-label="Option '+(i+1)+'" value="'+attr(x)+'" oninput="r14SurveyChange('+i+',\'opts\',this.value)"><input aria-label="Count '+(i+1)+'" type="number" min="0" max="10000" step="1" value="'+r14Survey.counts[i]+'" oninput="r14SurveyChange('+i+',\'counts\',this.value)"></div>').join('')+'</div><div class="rreport" id="r14chart"></div>'+details('Reveal data observations','<div id="r14findings"></div>')+r14Text('E-survey-analysis','Our main finding… Another point… One limitation…',4),'Adapted from p. 42, Activities 3–4. Both the sports and English-learning sample datasets are invented for practice and explicitly labeled simulated.')+r14Panel('Present your findings','<p>Use the result of your own survey. Make three accurate statements and explain one limitation.</p>'+r14Map('findings',r14Maps.E[1][1])+details('Language bank',ul(['The main thing we discovered was…','By far the most popular answer was…','A significant majority / roughly a third…','In contrast, only…','One limitation of this survey is…']))+r14Support('Who did you ask? How many? What exactly did they choose?','In the simulated English-learning survey, seven of twenty respondents chose videos (35%), and five chose vocabulary learning (25%). These are reported preferences, not proof of which method improves results.'),'Useful language adapted from p. 42; sample response based on the invented English-learning data. Choose the named English-learning dataset to reproduce these figures.')}
+function r14SurveyLab(){return r14Hero('3E · Pair mission','Survey Lab','One student interviews and records. The other checks counts and interprets results. Swap roles, then present together.')+r14Panel('Activities 3–4 · Create and conduct a survey','<div class="rgrid"><div class="rpeer"><h3>Bi · Interviewer</h3><p>Ask the question clearly and capture one response per person.</p></div><div class="rpeer tri"><h3>Trí · Data analyst</h3><p>Check the total, calculate proportions and look for patterns.</p></div></div><p>Choose a book topic (free-time activities, favorite movie type or college subjects), investigate English learning preferences, or design a related question. Use at least six options and one answer per respondent.</p>'+r18SurveyChooser()+r20Terms(['survey','respondent','population','sample','representative','self-report'])+'<p class="mini">For multiple-choice surveys, use a separate tally and denominator for each item.</p><label><b>Your question</b><input style="width:100%;padding:10px;border:1px solid #bccad4;border-radius:9px" value="'+attr(r14Survey.question)+'" oninput="r14Survey.question=this.value;r14SurveySave()"></label><div class="rbox"><div class="splot"><b>Response option</b><b>Count</b></div>'+r14Survey.opts.map((x,i)=>'<div class="splot r18-input-row" style="--series:'+R18_METHOD_COLORS[i]+'"><input aria-label="Option '+(i+1)+'" value="'+attr(x)+'" oninput="r14SurveyChange('+i+',\'opts\',this.value)"><input aria-label="Count '+(i+1)+'" type="number" min="0" max="10000" step="1" value="'+r14Survey.counts[i]+'" oninput="r14SurveyChange('+i+',\'counts\',this.value)"></div>').join('')+'</div><div class="rreport" id="r14chart"></div>'+details('Reveal data observations','<div id="r14findings"></div>')+r14Text('E-survey-analysis','Our main finding… Another point… One limitation…',4),'Adapted from p. 42, Activities 3–4. Both the sports and English-learning sample datasets are invented for practice and explicitly labeled simulated.')+r14Panel('Present your findings','<p>Use the result of your own survey. Make three accurate statements and explain one limitation.</p>'+r14Map('findings',r14Maps.E[1][1])+details('Language bank',ul(['The main thing we discovered was…','By far the most popular answer was…','A significant majority / roughly a third…','In contrast, only…','One limitation of this survey is…']))+r14Support('Who did you ask? How many? What exactly did they choose?','In the simulated English-learning survey, seven of twenty respondents chose videos (35%), and five chose vocabulary learning (25%). These are reported preferences, not proof of which method improves results.'),'Useful language adapted from p. 42; sample response based on the invented English-learning data. Choose the named English-learning dataset to reproduce these figures.')}
 const r14E6=[
 ['The graph shows the result of a survey ___ (conduct) at our school last month.','conducted'],
 ['Fifty students ___ (age) thirteen to fifteen were ___ (interview) about their reading habits.','aged; interviewed'],
 ['As can be ___ (see), only 20 percent of those ___ (survey) said they had read a novel in the previous six months.','seen; surveyed'],
 ['The most popular author was J.R.R. Tolkien, ___ (follow) by Anthony Horowitz.','followed'],
 ['We might expect a higher response if the survey were ___ (repeat) with a younger age group.','repeated']];
-function r14Writing(){return r14Hero('3E · Writing studio','Write an accurate survey report','Organize the report: purpose and method → findings → interpretation → limitation and conclusion.')+r14Panel('Activity 5 · Read the model in the Writing Bank','<p>Read the Unit 3 model report on p. 150. Answer both questions before you reveal.</p>'+r14Source('p150','Open original Writing Bank p. 150')+'<div class="rbox"><h4>1. What extra information is included which was not shown in the bar graph?</h4>'+details('Reveal answer','<p>Number of people surveyed (50), ages (13–55), the 68% who walked, the time of year and the reasons for not participating in sports.</p>')+'</div><div class="rbox"><h4>2. Which part of the description expresses opinion rather than fact?</h4>'+details('Reveal answer','<p>Paragraph 3. It discusses the possibility that weather influenced the results and predicts possible changes in summer.</p>')+'</div>','Student’s Book p. 42, Activity 5 and Writing Bank p. 150; supplied answer key.')+r14Panel('Activity 6 · Passive language for reports','<div class="rnote"><b>Passive forms:</b> be + past participle. Reduced clauses can use a past participle (a survey conducted at our school). Full passive grammar is revisited in Unit 5, p. 136.</div><p>Complete the sentences using the past participles of the verbs in parentheses. For two blanks, enter both answers separated by a semicolon.</p>'+r14E6.map((x,i)=>r14Blank((i+1)+'. '+x[0],x[1])).join('')+r14Conn('Preview of Unit 5','This is a brief introduction to report structures, not the full grammar lesson. See Perspectives 3, Unit 5, Grammar Reference p. 136 (Passives 1).',[]),'Student’s Book pp. 42–43, Activity 6; official answer key. Unit 5 grammar reference verified in supplied book.')+r14Panel('Activity 8 · Describe sports participation by gender','<p>Use the graph from p. 43 and the reporting phrases in Activities 6–7. Describe three observations, avoiding assumptions about the causes.</p><img style="width:min(100%,720px);display:block;margin:auto" src="'+R14IMG.gender+'" alt="Original stacked bar chart Sports Participation by Gender">'+r14Support('Compare proportions for the same activity. The bars represent the male and female shares among participants in each activity.','Just over 90% of soccer participants shown were male. In contrast, the vast majority of yoga participants shown were female (82.5%). The male and female shares for health and fitness were nearly equal (51% and 49%). The graph does not show why people chose each sport.')+'<p class="mini">These are proportions within each activity, not the percentage of all males or all females who do that sport.</p>'+btn('Practise academic data language',"go('E','Data Language Lab')",'rprimary'),'p. 43, Activity 8 · original graph, UK Department for Culture, Media and Sport; suggested response teacher-created.')+r14Panel('Model reconstruction · over 100 words',r14Puzzle('E'),'Original sports survey model based on the Sports practice dataset (20 simulated responses) in Survey Lab, not the textbook Writing Bank model. The Data Language Lab contains an additional report using the actual p. 43 chart.')+r14Panel('Write your own report','<p>Write 100–140 words about your survey. Use your actual data (or label simulated data), include three findings and one limitation.</p>'+studentBar()+r14Outline('E',['Purpose + sample + method','Main finding + exact figure','Comparison + another finding','Limitation + conclusion'])+details('Useful language',ul(['This report presents the results of a survey conducted…','Students were asked to…','The most popular response was…','In contrast, …','The findings suggest that…','However, one limitation is…']))+r14Text('E-writing-'+state.student,'Write the report here…',7)+'<div class="rnote">Peer revision: check the counts, quantity expressions, sentence order and whether the conclusion goes beyond the data.</div>','Teacher-created writing transfer, informed by Activities 5–8 and Writing Bank p. 150.')}
+function r14Writing(){return r14Hero('3E · Writing studio','Write an accurate survey report','Organize the report: purpose and method → findings → interpretation → limitation and conclusion.')+r14Panel('Activity 5 · Read the model in the Writing Bank','<p>Read the Unit 3 model report on p. 150. Answer both questions before you reveal.</p>'+r14Source('p150','Open original Writing Bank p. 150')+r20Terms(['sample','sample-size','finding','limitation'])+'<div class="rbox"><h4>1. What extra information is included which was not shown in the bar graph?</h4>'+details('Reveal answer','<p>Number of people surveyed (50), ages (13–55), the 68% who walked, the time of year and the reasons for not participating in sports.</p>')+'</div><div class="rbox"><h4>2. Which part of the description expresses opinion rather than fact?</h4>'+details('Reveal answer','<p>Paragraph 3. It discusses the possibility that weather influenced the results and predicts possible changes in summer.</p>')+'</div>','Student’s Book p. 42, Activity 5 and Writing Bank p. 150; supplied answer key.')+r14Panel('Activity 6 · Passive language for reports','<div class="rnote"><b>Passive forms:</b> be + past participle. Reduced clauses can use a past participle (a survey conducted at our school). Full passive grammar is revisited in Unit 5, p. 136.</div><p>Complete the sentences using the past participles of the verbs in parentheses. For two blanks, enter both answers separated by a semicolon.</p>'+r14E6.map((x,i)=>r14Blank((i+1)+'. '+x[0],x[1])).join('')+r14Conn('Preview of Unit 5','This is a brief introduction to report structures, not the full grammar lesson. See Perspectives 3, Unit 5, Grammar Reference p. 136 (Passives 1).',[]),'Student’s Book pp. 42–43, Activity 6; official answer key. Unit 5 grammar reference verified in supplied book.')+r14Panel('Activity 8 · Describe sports participation by gender','<p>Use the graph from p. 43 and the reporting phrases in Activities 6–7. Describe three observations, avoiding assumptions about the causes.</p><img style="width:min(100%,720px);display:block;margin:auto" src="'+R14IMG.gender+'" alt="Original stacked bar chart Sports Participation by Gender">'+r20Terms(['stacked-chart','proportion','denominator','percentage-point','limitation'])+r14Support('Compare proportions for the same activity. The bars represent the male and female shares among participants in each activity.','Just over 90% of soccer participants shown were male. In contrast, the vast majority of yoga participants shown were female (82.5%). The male and female shares for health and fitness were nearly equal (51% and 49%). The graph does not show why people chose each sport.')+'<p class="mini">These are proportions within each activity, not the percentage of all males or all females who do that sport.</p>'+btn('Practise academic data language',"go('E','Data Language Lab')",'rprimary'),'p. 43, Activity 8 · original graph, UK Department for Culture, Media and Sport; suggested response teacher-created.')+r14Panel('Model reconstruction · over 100 words',r14Puzzle('E'),'Original sports survey model based on the Sports practice dataset (20 simulated responses) in Survey Lab, not the textbook Writing Bank model. The Data Language Lab contains an additional report using the actual p. 43 chart.')+r14Panel('Write your own report','<p>Write 100–140 words about your survey. Use your actual data (or label simulated data), include three findings and one limitation.</p>'+studentBar()+r14Outline('E',['Purpose + sample + method','Main finding + exact figure','Comparison + another finding','Limitation + conclusion'])+details('Useful language',ul(['This report presents the results of a survey conducted…','Students were asked to…','The most popular response was…','In contrast, …','The findings suggest that…','However, one limitation is…']))+r14Text('E-writing-'+state.student,'Write the report here…',7)+'<div class="rnote">Peer revision: check the counts, quantity expressions, sentence order and whether the conclusion goes beyond the data.</div>','Teacher-created writing transfer, informed by Activities 5–8 and Writing Bank p. 150.')}
 const r14Recaps={D:[['Fair comparisons','Today’s tracks are faster than older cinder tracks.'],['Technology','Modern equipment can make a difference to performance.'],['Body specialization','Different sports favor different physical attributes.'],['Mindset','Determination can help athletes overcome setbacks.'],['Claim and evidence','The cycling example supports the claim that equipment matters.'],['Comparison','Owens might have been closer to Bolt on the same surface.'],['Evaluation','The example is persuasive, but the comparison is modeled.'],['Transfer','A real role model can inspire effort without winning every medal.']],E:[['Purpose and method','A survey was conducted to learn about students’ habits.'],['Participants','Twenty students were asked to choose one option.'],['Exact figures','Eight out of twenty chose having fun.'],['Approximation','Forty-eight percent is almost half.'],['Contrasting data','Five chose fitness, whereas only one chose meeting new people.'],['Evidence','The data suggest that fun was the most popular option in this sample.'],['Limitations','The sample was small and cannot represent the entire school.'],['Conclusion','Overall, the results suggest an idea for the sports club.']]};
 function r14Summary(l){return r14Hero('3'+l+' · Summary','Remember and reuse',l==='D'?'Three factors, concrete evidence and fair comparison.':'Method, data, comparisons and a cautious conclusion.')+r14Panel('Key takeaways · eight model sentences','<div class="recaps">'+r14Recaps[l].map(x=>'<div><b>'+e(x[0])+'</b><p>'+e(x[1])+'</p></div>').join('')+'</div>','Teacher-created recap from the lesson content.')+r14Panel('Connect Unit 3','<div class="rgrid">'+[['3A','Describe a role model',"go('A','Speaking')"],['3B','Support a viewpoint',"go('B','Critical Thinking')"],['3C','Compare performance',"go('C','Grammar')"],['3D','Evaluate evidence',"go('D','Evidence Board')"],['3E','Report survey findings',"go('E','Writing')"]].map(x=>'<div class="rbox"><b>'+x[0]+' · '+x[1]+'</b><br>'+btn('Review',x[2])+'</div>').join('')+'</div>','Unit 3, pp. 34–43. Cross-lesson review: adapted learning route.')}
 function r14Checkup(l){let d=R14DATA[l];return r14Hero('3'+l+' · Independent checkup','Show what you can do','Complete this task without opening hints. The teacher checks each criterion for Bi and Trí separately.')+r14Panel('Individual task',studentBar()+(l==='D'?'<p>Identify three factors that affect athletic performance, then explain why comparing athletes across generations can be difficult. Include two specific examples from the talk, explain what each example supports and mention a limitation. Answer one follow-up question from your partner.</p>':'<p>A group of 20 students answered a single-choice survey: 12 chose team sports, 5 chose individual sports, and 3 chose no sport. Write or speak a short report: describe the method, report at least three findings using suitable expressions, compare the categories and state one limitation. For the method, assume each student was asked one question.</p>')+r14Text(l+'-check-response-'+state.student,'Your independent response…',5)+'<h4>Teacher observation · '+e(names[state.student])+'</h4>'+d.criteria.map((x,i)=>'<label class="check"><input type="checkbox" '+(state.checks[l+'-'+state.student+'-'+i]?'checked':'')+' onchange="check(\''+l+'-'+state.student+'-'+i+'\',this.checked)"><span>'+e(l==='E'&&i===0?'Describe the question, sample and method clearly.':x)+'</span></label>').join('')+'<div class="row">'+btn(state.progress[l]?'Undo completion':'Mark lesson complete',"mark('"+l+"')",'rprimary')+'</div>','Teacher-created independent assessment. The survey dataset is hypothetical.')+r14Panel('Next step',l==='D'?'<p>Homework: choose a sport and compare two reliable figures or conditions. Bring one question we could investigate with a survey.</p>'+btn('Continue to 3E',"go('E')",'rprimary'):'<p><b>Unit 3 final project:</b> choose a sport or activity; explain a role model or improvement, support your argument with evidence and add a short survey report. Cite your sources and distinguish personal opinion from findings.</p>'+btn('Return to learning route',"go('Home')",'rprimary'),'Original transfer task linking Unit 3A–3E.')}
@@ -882,7 +1103,7 @@ function r14Page(l,t){let d=R14DATA[l],i=d.tabs.indexOf(t);if(i<0){t='Goal';i=0}
 const r14OldNav=nav;nav=function(){r14OldNav();let navEl=el('nav'),d=[...navEl.querySelectorAll('button')].find(b=>b.textContent.includes('3D'));if(d){d.textContent='3D';d.className=state.page==='D'?'active':'';let b=document.createElement('button');b.textContent='3E';b.className=state.page==='E'?'active':'';b.onclick=()=>go('E');d.insertAdjacentElement('afterend',b);let c=[...navEl.querySelectorAll('button')].find(b=>b.textContent==='3C');if(c){c.insertAdjacentElement('afterend',b);c.insertAdjacentElement('afterend',d)}}};
 for(const l of ['D','E'])V[l]=R14VOC.filter(v=>v[0]===l).map(v=>[v[1],v[2],v[3],v[5],v[4],v[6],v[7],v[8],v[10],[]]);
 const r14OldFlash=flash;flash=function(){let h=r14OldFlash();let mark=btn('3C',"fl.lesson='C';fl.idx=0;fl.flip=false;render(false)",fl.lesson==='C'?'active':'');return h.replace(mark,mark+['D','E'].map(l=>btn('3'+l,"fl.lesson='"+l+"';fl.idx=0;fl.flip=false;render(false)",fl.lesson===l?'active':'')).join(''))};
-const r14Prior=render;render=function(){r14Hide();let l=state.page,t=state.tab;r14FilterKind='all';if(l==='D'||l==='E'||l==='Home'){document.body.dataset.theme='base';el('app').classList.toggle('home',l==='Home');nav();el('app').innerHTML=(l==='Home'?r14Home():r14Page(l,t))+'<div class="foot">Perspectives 3 · Unit 3 · Studio Edition · Release 19</div>';if(l==='E'&&t==='Survey Lab')r14SurveyChart()}else{r14Prior();if(l==='Progress'){let app=el('app'),foot=app.querySelector('.foot');let extra=document.createElement('div');extra.className='r14 E';extra.innerHTML=r14Panel('3D–3E · Learning progress',['D','E'].map(p=>'<div class="rbox"><div class="row between"><b>3'+p+' · '+e(R14DATA[p].title)+'</b>'+btn(state.progress[p]?'Undo completion':'Mark complete',"mark('"+p+"')")+'</div>'+[0,1].map(i=>'<p>'+e(names[i])+': '+R14DATA[p].criteria.filter((_,j)=>state.checks[p+'-'+i+'-'+j]).length+' / 4 criteria observed</p>').join('')+'</div>').join(''));app.insertBefore(extra,foot);app.querySelectorAll('p').forEach(p=>{if(p.textContent.startsWith('3D is an outline'))p.textContent='Scores are game points, not grades.'})}}document.querySelectorAll('.foot').forEach(x=>x.textContent='Perspectives 3 · Unit 3 · Studio Edition · Release 19');let ed=document.querySelector('.edition');if(ed?.firstChild?.nodeType===3)ed.firstChild.textContent='Studio edition · Release 19 ';document.documentElement.style.setProperty('--r14-top',(el('nav').getBoundingClientRect().height)+'px')};
+const r14Prior=render;render=function(){r14Hide();let l=state.page,t=state.tab;r14FilterKind='all';if(l==='D'||l==='E'||l==='Home'){document.body.dataset.theme='base';el('app').classList.toggle('home',l==='Home');nav();el('app').innerHTML=(l==='Home'?r14Home():r14Page(l,t))+'<div class="foot">Perspectives 3 · Unit 3 · Studio Edition · Release 22</div>';if(l==='E'&&t==='Survey Lab')r14SurveyChart()}else{r14Prior();if(l==='Progress'){let app=el('app'),foot=app.querySelector('.foot');let extra=document.createElement('div');extra.className='r14 E';extra.innerHTML=r14Panel('3D–3E · Learning progress',['D','E'].map(p=>'<div class="rbox"><div class="row between"><b>3'+p+' · '+e(R14DATA[p].title)+'</b>'+btn(state.progress[p]?'Undo completion':'Mark complete',"mark('"+p+"')")+'</div>'+[0,1].map(i=>'<p>'+e(names[i])+': '+R14DATA[p].criteria.filter((_,j)=>state.checks[p+'-'+i+'-'+j]).length+' / 4 criteria observed</p>').join('')+'</div>').join(''));app.insertBefore(extra,foot);app.querySelectorAll('p').forEach(p=>{if(p.textContent.startsWith('3D is an outline'))p.textContent='Scores are game points, not grades.'})}}document.querySelectorAll('.foot').forEach(x=>x.textContent='Perspectives 3 · Unit 3 · Studio Edition · Release 22');let ed=document.querySelector('.edition');if(ed?.firstChild?.nodeType===3)ed.firstChild.textContent='Studio edition · Release 22 ';document.documentElement.style.setProperty('--r14-top',(el('nav').getBoundingClientRect().height)+'px')};
 // Release 17 · a presentation-only activity palette.
 // The colors decorate exercise containers, never vocabulary POS, peer identities,
 // correctness states, student work, or answer/hint controls.
@@ -963,4 +1184,542 @@ const r17PriorRender=render;
 render=function(...args){const result=r17PriorRender(...args);r17Decorate();return result};
 
 render();
-</script></body></html>
+</script>
+<!-- R23 · independent bonus-score arcade; original R22 lesson content is retained. -->
+<style id="r23-arcade-shell-css">
+#r23-arcade-dialog{box-sizing:border-box;position:fixed;inset:0;margin:auto;padding:0;border:1px solid #d5deef;border-radius:19px;width:min(940px,calc(100% - 20px));max-width:none;height:min(880px,calc(100% - 20px));max-height:none;background:#f7f9fc;color:#1c2943;box-shadow:0 24px 85px #09132566;overflow:hidden;z-index:2147483000}
+#r23-arcade-dialog:not([open]){display:none!important}
+#r23-arcade-dialog::backdrop{background:#0b1739b3;backdrop-filter:blur(3px)}
+#r23-arcade-dialog .r23-dialog-layout{height:100%;display:flex;flex-direction:column;min-height:0}
+#r23-arcade-dialog .r23-arcade-header{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#14284a;color:#fff;padding:12px 18px;flex:none}
+#r23-arcade-dialog .r23-arcade-header h2{margin:0;color:#fff;font-family:inherit;font-size:20px;line-height:1.3;font-weight:750}
+#r23-arcade-dialog .r23-arcade-caption{font-size:12px;color:#cbd8f2;margin-top:2px}
+#r23-arcade-close{color:#fff;background:#2d4367;border:1px solid #758bab;border-radius:9px;padding:8px 12px;white-space:nowrap;font-size:13px}
+#r23-arcade-close:hover:not(:disabled){background:#435d85}#r23-arcade-close:disabled{opacity:.6;cursor:wait}
+#r23-arcade-frame{display:block;flex:1 1 0%;width:100%;min-height:0;border:0;background:#f7f9fc}
+#nav #r23-arcade-launch,#r23-arcade-game-launch{background:#2d448b!important;border:1px solid #4a65ac!important;color:#fff!important;font-weight:700;white-space:nowrap;border-radius:10px}
+#r23-arcade-game-launch{padding:10px 16px;font-size:15px}
+#r23-arcade-game-entry{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:8px 0 15px;padding:13px 16px;border:1px solid #c9d7f2;background:#edf3ff;border-radius:13px;color:#23375f}
+#r23-arcade-game-entry strong{font-size:16px;display:block}
+#r23-arcade-game-entry span{font-size:13px}
+@media(max-width:520px){#r23-arcade-dialog{width:calc(100% - 8px);height:calc(100% - 8px);border-radius:12px}#r23-arcade-dialog .r23-arcade-header{padding:10px;gap:6px}#r23-arcade-dialog .r23-arcade-header h2{font-size:15px}#r23-arcade-dialog .r23-arcade-caption{font-size:10px}#r23-arcade-close{font-size:12px;padding:7px 8px}}
+</style>
+<dialog id="r23-arcade-dialog" aria-labelledby="r23-arcade-heading">
+  <div class="r23-dialog-layout">
+    <div class="r23-arcade-header"><div><h2 id="r23-arcade-heading">🕹️ Lucky Score Arcade 9.0</h2><div class="r23-arcade-caption">Bonus scores · Tap a player's score to choose their turn</div></div><button type="button" id="r23-arcade-close">← Return to lesson</button></div>
+    <iframe id="r23-arcade-frame" title="Lucky Score Arcade 9.0" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;title&gt;Lucky Score Arcade 9.0&lt;/title&gt;&lt;/head&gt;&lt;body&gt;&lt;div id=&quot;lucky-score-arcade-v9&quot;&gt;
+&lt;style&gt;
+#lucky-score-arcade-v9{--a:#2b87ff;--b:#ff8a3b;--stage:#10172d;--ink:#f2f5ff;--sub:#bac8e8;max-width:680px;margin:auto;display:grid;gap:10px;color:var(--foreground)}
+#lucky-score-arcade-v9 .ar-scoreboard{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#lucky-score-arcade-v9 .ar-team{display:flex;justify-content:space-between;align-items:center;gap:6px;min-width:0}
+#lucky-score-arcade-v9 .ar-team-name{display:flex;align-items:center;gap:7px;white-space:nowrap}
+#lucky-score-arcade-v9 .ar-dot{width:11px;height:11px;border-radius:50%;background:var(--a)}
+#lucky-score-arcade-v9 .ar-team:nth-child(2) .ar-dot{background:var(--b)}
+#lucky-score-arcade-v9 .ar-total{font-size:1.65em;font-weight:500;transform-origin:right center;line-height:1}
+#lucky-score-arcade-v9 .ar-total.bump{animation:ar-bump .45s ease both}
+@keyframes ar-bump{50%{transform:scale(1.3)}}
+#lucky-score-arcade-v9 .ar-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+#lucky-score-arcade-v9 .ar-nav button{white-space:normal;min-width:0}
+#lucky-score-arcade-v9 .ar-game-title{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#lucky-score-arcade-v9 .ar-turn{font-weight:500;color:var(--foreground)}
+#lucky-score-arcade-v9 .ar-stage{position:relative;overflow:hidden;border-radius:16px;background:var(--stage);color:var(--ink);display:grid;place-items:center;min-width:0}
+#lucky-score-arcade-v9 .ar-canvas{width:100%;height:auto;max-width:510px;display:block;aspect-ratio:360/302}
+#lucky-score-arcade-v9 .ar-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:min(100%,480px);padding:16px;box-sizing:border-box}
+#lucky-score-arcade-v9 .ar-tile{background:linear-gradient(145deg,#5849ac,#30286b);border:1px solid #9388e8;color:#fff;border-radius:12px;aspect-ratio:1.22;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:inherit;box-shadow:0 4px 0 #201942;min-width:0;overflow:hidden;transition:transform .15s,background .2s}
+#lucky-score-arcade-v9 .ar-tile:active:not(:disabled){transform:translateY(3px)}
+#lucky-score-arcade-v9 .ar-tile .emoji{font-size:2.2em;line-height:1.2}
+#lucky-score-arcade-v9 .ar-tile .num{font-weight:500}
+#lucky-score-arcade-v9 .ar-tile[data-open=&quot;true&quot;]{background:linear-gradient(145deg,#157053,#0e493b);border-color:#41d8a9;box-shadow:none;opacity:1;animation:ar-flip .4s both}
+#lucky-score-arcade-v9 .ar-map{background:radial-gradient(ellipse at 40% 50%,#d7b874 0%,#b08a4c 51%,#294f6d 52%,#172f53 100%);border-radius:12px}
+#lucky-score-arcade-v9 .ar-map .ar-tile{background:linear-gradient(140deg,rgba(97,72,39,.88),rgba(56,38,25,.97));border-color:#e5cc91;box-shadow:0 4px 0 #352919}
+#lucky-score-arcade-v9 .ar-map .ar-tile[data-open=&quot;true&quot;]{background:linear-gradient(145deg,#926b17,#4a3913);border-color:#ffd66c}
+@keyframes ar-flip{0%{transform:scale(.78) rotateY(90deg)}75%{transform:scale(1.06)}100%{transform:scale(1)}}
+#lucky-score-arcade-v9 .ar-settings,#lucky-score-arcade-v9 .ar-actions,#lucky-score-arcade-v9 .ar-control{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
+#lucky-score-arcade-v9 .ar-choices{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;max-width:510px;width:100%;margin:auto}
+#lucky-score-arcade-v9 .ar-choices button{min-width:0}
+#lucky-score-arcade-v9 .ar-result{min-height:24px;text-align:center;font-weight:500}
+#lucky-score-arcade-v9 .ar-result.win{color:var(--green)}
+#lucky-score-arcade-v9 .ar-reward{position:absolute;top:27%;left:15%;right:15%;z-index:2;background:rgba(15,23,42,.92);border:1px solid #6d83b7;border-radius:16px;padding:15px;text-align:center;pointer-events:none;opacity:0;color:white}
+#lucky-score-arcade-v9 .ar-reward.show{animation:ar-reward 1.7s both}
+#lucky-score-arcade-v9 .ar-reward strong{font-size:2.6em;font-weight:500;color:#ffe082;line-height:1.3}
+@keyframes ar-reward{0%{opacity:0;transform:scale(.65)}14%{opacity:1;transform:scale(1.06)}25%,77%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(.95)}}
+#lucky-score-arcade-v9 .ar-confetti{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:3}
+#lucky-score-arcade-v9 .ar-confetti i{position:absolute;left:50%;top:72%;width:7px;height:9px;border-radius:2px;animation:ar-confetti 1.25s ease-out both}
+@keyframes ar-confetti{0%{transform:translate(0,0) rotate(0deg);opacity:1}70%{opacity:1}100%{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+#lucky-score-arcade-v9 [hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){#lucky-score-arcade-v9 .ar-reward.show,#lucky-score-arcade-v9 .ar-tile[data-open=&quot;true&quot;],#lucky-score-arcade-v9 .ar-total.bump{animation:none}}
+@media(max-width:360px){#lucky-score-arcade-v9 .ar-grid{gap:6px;padding:9px}#lucky-score-arcade-v9 .ar-tile .emoji{font-size:1.8em}}
+
+#lucky-score-arcade-v9{--game-accent:#38bdf8;--stage:#0c2854}
+#lucky-score-arcade-v9[data-mode=&quot;box&quot;]{--game-accent:#fa75bd;--stage:#5a2167}
+#lucky-score-arcade-v9[data-mode=&quot;wheel&quot;]{--game-accent:#c084fc;--stage:#321568}
+#lucky-score-arcade-v9[data-mode=&quot;treasure&quot;]{--game-accent:#31d9a6;--stage:#075b67}
+#lucky-score-arcade-v9[data-mode=&quot;shot&quot;]{--game-accent:#ffad42;--stage:#145a83}
+#lucky-score-arcade-v9[data-mode=&quot;dice&quot;]{--game-accent:#32d9d9;--stage:#144b63}
+#lucky-score-arcade-v9 .ar-nav .ar-mode{--mode-color:#38bdf8;background:color-mix(in srgb,var(--mode-color) 14%,var(--card));border-color:color-mix(in srgb,var(--mode-color) 40%,var(--border));color:var(--foreground)}
+#lucky-score-arcade-v9 .ar-nav .ar-mode[data-game=&quot;box&quot;]{--mode-color:#fa75bd}
+#lucky-score-arcade-v9 .ar-nav .ar-mode[data-game=&quot;wheel&quot;]{--mode-color:#c084fc}
+#lucky-score-arcade-v9 .ar-nav .ar-mode[data-game=&quot;treasure&quot;]{--mode-color:#31d9a6}
+#lucky-score-arcade-v9 .ar-nav .ar-mode[data-game=&quot;shot&quot;]{--mode-color:#ffad42}
+#lucky-score-arcade-v9 .ar-nav .ar-mode[data-game=&quot;dice&quot;]{--mode-color:#32d9d9}
+#lucky-score-arcade-v9 .ar-nav .ar-mode[aria-pressed=&quot;true&quot;]{background:var(--mode-color);border-color:var(--mode-color);color:#102038;font-weight:500;box-shadow:0 3px 0 color-mix(in srgb,var(--mode-color) 65%,#182641)}
+#lucky-score-arcade-v9 .ar-game-title h3{color:color-mix(in srgb,var(--game-accent) 65%,var(--foreground));font-weight:500}
+#lucky-score-arcade-v9 .ar-stage{background:radial-gradient(ellipse at 45% 15%,color-mix(in srgb,var(--game-accent) 38%,var(--stage)),var(--stage) 75%)}
+#lucky-score-arcade-v9 .ar-actions .btn-primary{background:var(--game-accent);color:#102038;border-color:var(--game-accent)}
+#lucky-score-arcade-v9 .ar-control .btn[aria-pressed=&quot;true&quot;],#lucky-score-arcade-v9 .ar-choices .btn[aria-pressed=&quot;true&quot;]{background:var(--game-accent);color:#102038;border-color:var(--game-accent)}
+#lucky-score-arcade-v9 .ar-tile{background:linear-gradient(145deg,#e068bd,#9537ab 58%,#6c228c);border-color:#ffb4eb;box-shadow:0 5px 0 #6a237e,0 0 13px #f468bc36}
+#lucky-score-arcade-v9 .ar-tile:nth-child(3n+2){background:linear-gradient(145deg,#54bafa,#4c58d5 63%,#4032a3);border-color:#a3dcff;box-shadow:0 5px 0 #3834a1}
+#lucky-score-arcade-v9 .ar-tile:nth-child(3n){background:linear-gradient(145deg,#ffb65c,#f47768 58%,#b54089);border-color:#ffe4ae;box-shadow:0 5px 0 #a63d79}
+#lucky-score-arcade-v9 .ar-tile[data-open=&quot;true&quot;]{background:linear-gradient(140deg,#36c995,#0d8064);border-color:#a4ffe3;box-shadow:none;color:#fff}
+#lucky-score-arcade-v9 .ar-map{background:radial-gradient(ellipse at 45% 52%,#79da9d 0%,#49c189 41%,#ffde8c 47%,#4ec9dd 54%,#1988b9 100%);width:100%;border-radius:0}
+#lucky-score-arcade-v9 .ar-map .ar-tile{background:linear-gradient(140deg,#267e62,#12684e);border-color:#d9f5b2;box-shadow:0 4px 0 #0b4f47}
+#lucky-score-arcade-v9 .ar-map .ar-tile:nth-child(3n+2){background:linear-gradient(140deg,#51913d,#315c37);border-color:#e5f3b1}
+#lucky-score-arcade-v9 .ar-map .ar-tile:nth-child(3n){background:linear-gradient(140deg,#2eaaae,#166785);border-color:#adf4eb}
+#lucky-score-arcade-v9 .ar-map .ar-tile[data-open=&quot;true&quot;]{background:linear-gradient(140deg,#ffce54,#b97d20);border-color:#fff0b5;box-shadow:none;color:#332009}
+#lucky-score-arcade-v9 .ar-result.miss{color:var(--destructive)}
+
+
+#lucky-score-arcade-v9 .ar-tile[data-open=&quot;true&quot;][data-kind=&quot;minus&quot;]{background:linear-gradient(150deg,#fc858c,#be3358 65%,#8b204d);border-color:#ffd0d6;color:#fff;box-shadow:none}
+#lucky-score-arcade-v9 .ar-tile[data-open=&quot;true&quot;][data-kind=&quot;swap&quot;]{background:linear-gradient(150deg,#bca4ff,#7b51db 63%,#4930a1);border-color:#eadbff;color:#fff;box-shadow:none}
+#lucky-score-arcade-v9 .ar-reward.penalty strong{color:#ff9da7}
+#lucky-score-arcade-v9 .ar-reward.swap strong{color:#d8bbff;font-size:2.15em}
+
+#lucky-score-arcade-v9 .ar-map .ar-tile[data-open=&quot;true&quot;][data-kind=&quot;rock&quot;]{background:linear-gradient(145deg,#8598a9,#46566d);border-color:#c9d7e6;color:#fff;box-shadow:none}
+#lucky-score-arcade-v9 .ar-map .ar-tile[data-open=&quot;true&quot;][data-kind=&quot;minus&quot;]{background:linear-gradient(145deg,#e86e61,#9a2d4c);border-color:#ffd4c0;color:#fff;box-shadow:none}
+#lucky-score-arcade-v9 .ar-reward.rock strong{color:#c8d7e5}
+#lucky-score-arcade-v9 .ar-difficulty{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:100%;max-width:510px}
+#lucky-score-arcade-v9 .ar-difficulty .btn{white-space:normal;min-width:0;line-height:1.35}
+#lucky-score-arcade-v9 .ar-difficulty .btn[aria-pressed=&quot;true&quot;]{background:var(--game-accent);color:#102038;border-color:var(--game-accent)}
+
+#lucky-score-arcade-v9 .ar-stage{width:100%;max-width:580px;margin:auto}
+#lucky-score-arcade-v9 .ar-canvas{max-width:none;width:100%}
+#lucky-score-arcade-v9 .ar-choices,#lucky-score-arcade-v9 .ar-difficulty{max-width:580px}
+#lucky-score-arcade-v9 .ar-grid{width:100%;max-width:580px}
+#lucky-score-arcade-v9[data-mode=&quot;mine&quot;]{--game-accent:#8ae76b;--stage:#135445}
+#lucky-score-arcade-v9 .ar-nav .ar-mode[data-game=&quot;mine&quot;]{--mode-color:#8ae76b}
+#lucky-score-arcade-v9 .ar-nav{grid-template-columns:repeat(4,minmax(0,1fr))}
+#lucky-score-arcade-v9 .ar-mine{grid-template-columns:repeat(4,minmax(0,1fr));padding:14px;gap:8px;background:linear-gradient(120deg,#1d806c,#14494d)}
+#lucky-score-arcade-v9 .ar-mine .ar-tile{aspect-ratio:1.08;background:linear-gradient(145deg,#48b28d,#21755e);border-color:#91dfb0;box-shadow:0 5px 0 #134f45;color:#fff}
+#lucky-score-arcade-v9 .ar-mine .ar-tile:nth-child(2n){background:linear-gradient(145deg,#6cbd67,#368c55);border-color:#b0e6a3}
+#lucky-score-arcade-v9 .ar-mine .ar-tile .num{font-size:.92em;text-align:center;font-variant-numeric:tabular-nums}
+#lucky-score-arcade-v9 .ar-mine .ar-tile[data-open=&quot;true&quot;][data-kind=&quot;plus&quot;]{background:linear-gradient(135deg,#ffdf75,#b47d20);border-color:#fff0b5;box-shadow:none;color:#392308}
+#lucky-score-arcade-v9 .ar-mine .ar-tile[data-open=&quot;true&quot;][data-kind=&quot;bomb&quot;]{background:linear-gradient(145deg,#ef8976,#b92c43);border-color:#ffc6bb;box-shadow:none;color:#fff}
+#lucky-score-arcade-v9 .ar-reward.bomb strong{color:#ffad9b;font-size:1.8em}
+#lucky-score-arcade-v9 .ar-stage.boom{animation:ar-boom .42s ease both}
+@keyframes ar-boom{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-5px)}40%,80%{transform:translateX(5px)}}
+@media(max-width:440px){#lucky-score-arcade-v9 .ar-nav{grid-template-columns:repeat(3,minmax(0,1fr))}#lucky-score-arcade-v9 .ar-mine{gap:5px;padding:9px}}
+@media(prefers-reduced-motion:reduce){#lucky-score-arcade-v9 .ar-stage.boom{animation:none}}
+&lt;/style&gt;&lt;style&gt;
+:root{color-scheme:light;--foreground:#19243d;--card:#fff;--border:#d7dfec;--green:#087b48;--destructive:#b92342;font-family:system-ui,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;min-width:0;background:#f7f9fc}
+body{padding:12px 16px 16px;font-size:15px}
+button,input{font:inherit}button{cursor:pointer;touch-action:manipulation}button:disabled{cursor:default}
+button:focus-visible,input:focus-visible{outline:3px solid #426ee5;outline-offset:3px}
+.card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:10px 14px}
+.btn{min-height:34px;border:1px solid var(--border);border-radius:9px;background:#fff;color:var(--foreground);padding:6px 10px;font-size:14px;font-weight:650;line-height:1.25}
+.btn:hover:not(:disabled){filter:brightness(.97)}
+.btn:disabled:not([data-open=&quot;true&quot;]){opacity:.70}
+.btn-primary{font-size:16px;padding:9px 18px;min-height:40px;font-weight:750}
+.btn-ghost{background:transparent}
+.form-check{display:inline-flex;gap:6px;align-items:center;font-size:13px;cursor:pointer}
+.form-check input{width:16px;height:16px;accent-color:#4c6fdd;margin:0}
+.tabular-nums{font-variant-numeric:tabular-nums}
+.ar-game-title h3{margin:0;font-size:19px;line-height:1.25}
+#lucky-score-arcade-v9 .ar-team{color:#19243d;position:relative;text-align:left;min-height:50px;transition:box-shadow .16s,border-color .16s}
+#lucky-score-arcade-v9 .ar-team[aria-pressed=&quot;true&quot;]{border-color:#2b87ff;box-shadow:inset 0 0 0 1.5px #2b87ff;background:#eaf4ff}
+#lucky-score-arcade-v9 .ar-team:nth-child(2)[aria-pressed=&quot;true&quot;]{border-color:#ff8a3b;box-shadow:inset 0 0 0 1.5px #ff8a3b;background:#fff3e6}
+#lucky-score-arcade-v9 .ar-team-name{font-weight:700}
+#lucky-score-arcade-v9 .ar-total{font-weight:750}
+#lucky-score-arcade-v9 .ar-tile .num{font-weight:700}
+#lucky-score-arcade-v9 .ar-stage{max-width:min(580px,max(280px,calc(110vh - 225px)))}
+#lucky-score-arcade-v9 .ar-difficulty{margin:auto}
+#lucky-score-arcade-v9 .ar-result{font-size:15px;min-height:20px;line-height:1.3}
+#lucky-score-arcade-v9 .ar-settings{justify-content:space-between}
+#lucky-score-arcade-v9 .ar-nav .ar-mode{background-color:#e8eef7}
+#lucky-score-arcade-v9 .ar-nav .ar-mode[aria-pressed=&quot;true&quot;]{background-color:var(--mode-color)}
+#lucky-score-arcade-v9 .ar-stage{background-color:var(--stage)}
+@media(min-width:690px){#lucky-score-arcade-v9{max-width:760px;gap:8px}#lucky-score-arcade-v9 .ar-nav{grid-template-columns:repeat(7,minmax(0,1fr))}#lucky-score-arcade-v9 .ar-nav .ar-mode{padding:7px 3px;font-size:13px}}
+@media(max-width:480px){body{padding:10px}#lucky-score-arcade-v9 .ar-turn{font-size:13px}.ar-game-title h3{font-size:16px}#lucky-score-arcade-v9 .ar-nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
+&lt;/style&gt;
+&lt;div class=&quot;ar-scoreboard&quot;&gt;
+  &lt;button type=&quot;button&quot; class=&quot;card ar-team&quot; id=&quot;ar-pick-a&quot; aria-label=&quot;Choose Bi&#x27;s turn&quot; aria-pressed=&quot;true&quot;&gt;&lt;span class=&quot;ar-team-name&quot;&gt;&lt;span class=&quot;ar-dot&quot;&gt;&lt;/span&gt;Bi&lt;/span&gt;&lt;span id=&quot;ar-a&quot; class=&quot;ar-total tabular-nums&quot;&gt;0&lt;/span&gt;&lt;/button&gt;
+  &lt;button type=&quot;button&quot; class=&quot;card ar-team&quot; id=&quot;ar-pick-b&quot; aria-label=&quot;Choose Trí&#x27;s turn&quot; aria-pressed=&quot;false&quot;&gt;&lt;span class=&quot;ar-team-name&quot;&gt;&lt;span class=&quot;ar-dot&quot;&gt;&lt;/span&gt;Trí&lt;/span&gt;&lt;span id=&quot;ar-b&quot; class=&quot;ar-total tabular-nums&quot;&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;/div&gt;
+&lt;div class=&quot;ar-nav&quot; id=&quot;ar-nav&quot; role=&quot;group&quot; aria-label=&quot;Reward games&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;ar-game-title&quot;&gt;&lt;h3 id=&quot;ar-title&quot;&gt;🏓 Lucky Ball Drop&lt;/h3&gt;&lt;span class=&quot;ar-turn&quot; id=&quot;ar-turn&quot;&gt;Bi&#x27;s turn&lt;/span&gt;&lt;/div&gt;
+&lt;div id=&quot;ar-top&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;ar-stage&quot; id=&quot;ar-stage&quot;&gt;
+  &lt;canvas id=&quot;ar-canvas&quot; class=&quot;ar-canvas&quot; width=&quot;720&quot; height=&quot;604&quot; role=&quot;img&quot; aria-label=&quot;Arcade game animation&quot;&gt;&lt;/canvas&gt;
+  &lt;div id=&quot;ar-grid&quot; class=&quot;ar-grid&quot; hidden&gt;&lt;/div&gt;
+  &lt;div class=&quot;ar-reward&quot; id=&quot;ar-reward&quot; aria-hidden=&quot;true&quot;&gt;&lt;div id=&quot;ar-reward-label&quot;&gt;Nice!&lt;/div&gt;&lt;strong id=&quot;ar-reward-points&quot;&gt;+50&lt;/strong&gt;&lt;/div&gt;
+  &lt;div id=&quot;ar-confetti&quot; class=&quot;ar-confetti&quot; aria-hidden=&quot;true&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;ar-result&quot; id=&quot;ar-result&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;ar-actions&quot; id=&quot;ar-actions&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;ar-settings&quot;&gt;
+  &lt;label class=&quot;form-check&quot;&gt;&lt;input type=&quot;checkbox&quot; id=&quot;ar-sound&quot; class=&quot;form-check-input&quot; checked&gt;&lt;span class=&quot;form-check-label&quot;&gt;🔊 Sound&lt;/span&gt;&lt;/label&gt;
+  &lt;button type=&quot;button&quot; id=&quot;ar-reset&quot; class=&quot;btn btn-ghost&quot;&gt;Reset scores&lt;/button&gt;
+&lt;/div&gt;
+&lt;script&gt;
+(()=&gt;{
+ const root=document.getElementById(&#x27;lucky-score-arcade-v9&#x27;),get=id=&gt;root.querySelector(&#x27;#&#x27;+id);
+ const canvas=get(&#x27;ar-canvas&#x27;),c=canvas.getContext(&#x27;2d&#x27;),W=360,H=302;
+ c.scale(2,2);
+ const games=[[&#x27;ball&#x27;,&#x27;🏓&#x27;,&#x27;Ball Drop&#x27;,&#x27;Lucky Ball Drop&#x27;],[&#x27;box&#x27;,&#x27;🎁&#x27;,&#x27;Boxes&#x27;,&#x27;Mystery Boxes&#x27;],[&#x27;wheel&#x27;,&#x27;🎡&#x27;,&#x27;Wheel&#x27;,&#x27;Lucky Wheel&#x27;],[&#x27;treasure&#x27;,&#x27;🏝️&#x27;,&#x27;Treasure&#x27;,&#x27;Treasure Hunt&#x27;],[&#x27;shot&#x27;,&#x27;🏀&#x27;,&#x27;Shot&#x27;,&#x27;Lucky Shot&#x27;],[&#x27;dice&#x27;,&#x27;🎲&#x27;,&#x27;Dice&#x27;,&#x27;Lucky Dice&#x27;],[&#x27;mine&#x27;,&#x27;💣&#x27;,&#x27;Minefield&#x27;,&#x27;Defuse the Minefield&#x27;]];
+ const palette=[&#x27;#25c9ff&#x27;,&#x27;#ff9f37&#x27;,&#x27;#b99aff&#x27;,&#x27;#39e6ae&#x27;,&#x27;#ffdc4b&#x27;,&#x27;#ff6cbb&#x27;,&#x27;#649eff&#x27;,&#x27;#ff7c68&#x27;];
+ const scores=[0,0],nav=[],buttons=[],reduce=window.matchMedia&amp;&amp;window.matchMedia(&#x27;(prefers-reduced-motion: reduce)&#x27;).matches;
+ let team=0,mode=&#x27;mine&#x27;,busy=false,anim=0,ballFxRaf=0,fxTimer=0,audio=null,lastPing=0,playId=0;
+ const state={ball:{selected:2,hit:-1,b:null,trail:[],sparks:[],slow:false,landingFx:null,slots:[]},wheel:{angle:0,hit:-1},shot:{difficulty:0,hit:-1,miss:-1,ball:{x:180,y:258},trail:[],bags:[{h:0,m:0,streak:0},{h:0,m:0,streak:0},{h:0,m:0,streak:0}],hoopBags:[{hit:[],miss:[]},{hit:[],miss:[]},{hit:[],miss:[]}],lastTarget:null,lastOutcome:null},dice:{faces:[1,1],rolling:false},box:{values:[],opened:[]},treasure:{values:[],opened:[]},mine:{values:[],opened:[],layoutBag:[],lastLayout:null}};
+ const rand=n=&gt;Math.floor(Math.random()*n),clamp=(n,a,b)=&gt;Math.max(a,Math.min(b,n)),mod=(n,m)=&gt;(n%m+m)%m;
+ const shuffle=a=&gt;{a=[...a];for(let i=a.length-1;i&gt;0;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+ const startXs=[52,116,180,244,308],wheelValues=[20,50,30,80,100,40,60,150],shotValues=[30,70,130],shotChance=[.80,.70,.60],shotBonus=[0,10,20];
+ function randomBallSlots(){
+  const s=state.ball,old=s.slots.join(&#x27;,&#x27;),groups=[[10,20,30],[40,50],[60,70],[80,90],[100,110],[120,130],[150]];
+  const positives=shuffle(groups.map(g=&gt;g[rand(g.length)])),neg=shuffle([-10,-20]),penaltyPositions=shuffle([1,3,5,7]).slice(0,2);
+  const next=Array.from({length:9},(_,i)=&gt;penaltyPositions.includes(i)?neg.pop():positives.pop());
+  if(next.join(&#x27;,&#x27;)===old){const a=next.findIndex(v=&gt;v&gt;0),b=next.findIndex((v,i)=&gt;v&gt;0&amp;&amp;i!==a);[next[a],next[b]]=[next[b],next[a]]}
+  s.slots=next;return next;
+ }
+ const pegs=[];for(let r=0;r&lt;6;r++){(r%2===0?[40,96,152,208,264,320]:[12,68,124,180,236,292,348]).forEach(x=&gt;pegs.push({x,y:42+r*39,flash:0}))}
+ const scTeam=()=&gt;team?&#x27;Trí&#x27;:&#x27;Bi&#x27;,teamColor=()=&gt;team?&#x27;#ff9949&#x27;:&#x27;#44a9ff&#x27;;
+ function audioReady(){if(!get(&#x27;ar-sound&#x27;).checked)return;try{audio=audio||new(window.AudioContext||window.webkitAudioContext)();if(audio.state===&#x27;suspended&#x27;)audio.resume().catch(()=&gt;{})}catch(e){}}
+ function tone(f0,f1,dur,vol=.06,delay=0,kind=&#x27;triangle&#x27;){
+  if(!get(&#x27;ar-sound&#x27;).checked||!audio||audio.state!==&#x27;running&#x27;)return;
+  try{const at=audio.currentTime+delay,o=audio.createOscillator(),g=audio.createGain();o.type=kind;o.frequency.setValueAtTime(f0,at);o.frequency.exponentialRampToValueAtTime(Math.max(30,f1),at+dur*.9);g.gain.setValueAtTime(.0001,at);g.gain.exponentialRampToValueAtTime(vol,at+.008);g.gain.exponentialRampToValueAtTime(.0001,at+dur);o.connect(g);g.connect(audio.destination);o.start(at);o.stop(at+dur+.02)}catch(e){}
+ }
+ function clickSound(){tone(650,900,.065,.045)}
+ function ping(){if(!audio||audio.currentTime-lastPing&lt;.055)return;lastPing=audio.currentTime;let f=620+Math.random()*800;tone(f,f*.72,.075,.055)}
+ function rewardSound(n){tone(160,62,.16,.1,0,&#x27;sine&#x27;);tone(420,1100,.23,.07,.12);tone(950,1550,.23,.06,.25,&#x27;sine&#x27;);if(n&gt;=150){tone(720,2200,.45,.07,.37);tone(1800,2800,.22,.045,.55,&#x27;sine&#x27;)}}
+ function confetti(n){
+  const cont=get(&#x27;ar-confetti&#x27;);cont.replaceChildren();if(reduce)return;
+  for(let i=0;i&lt;(n&gt;=150?64:30);i++){const el=document.createElement(&#x27;i&#x27;),ang=Math.random()*Math.PI*2,dist=80+Math.random()*185;el.style.background=palette[i%palette.length];el.style.setProperty(&#x27;--x&#x27;,Math.cos(ang)*dist+&#x27;px&#x27;);el.style.setProperty(&#x27;--y&#x27;,(Math.sin(ang)*dist-65)+&#x27;px&#x27;);el.style.setProperty(&#x27;--r&#x27;,(Math.random()*720-360)+&#x27;deg&#x27;);el.style.animationDelay=(Math.random()*.12)+&#x27;s&#x27;;cont.appendChild(el)}
+  const pop=get(&#x27;ar-reward&#x27;);pop.classList.remove(&#x27;penalty&#x27;,&#x27;swap&#x27;,&#x27;rock&#x27;,&#x27;bomb&#x27;);get(&#x27;ar-reward-label&#x27;).textContent=n&gt;=150?&#x27;🎉 JACKPOT!&#x27;:n&gt;=80?&#x27;Great reward!&#x27;:&#x27;Nice!&#x27;;get(&#x27;ar-reward-points&#x27;).textContent=&#x27;+&#x27;+n;pop.classList.remove(&#x27;show&#x27;);void pop.offsetWidth;pop.classList.add(&#x27;show&#x27;);
+  clearTimeout(fxTimer);fxTimer=setTimeout(()=&gt;{cont.replaceChildren();pop.classList.remove(&#x27;show&#x27;)},1750);
+ }
+ function specialOverlay(kind,title,amount){
+  clearTimeout(fxTimer);const pop=get(&#x27;ar-reward&#x27;);pop.classList.remove(&#x27;show&#x27;,&#x27;penalty&#x27;,&#x27;swap&#x27;,&#x27;rock&#x27;,&#x27;bomb&#x27;);pop.classList.add(kind);get(&#x27;ar-reward-label&#x27;).textContent=title;get(&#x27;ar-reward-points&#x27;).textContent=amount;void pop.offsetWidth;pop.classList.add(&#x27;show&#x27;);fxTimer=setTimeout(()=&gt;pop.classList.remove(&#x27;show&#x27;,&#x27;penalty&#x27;,&#x27;swap&#x27;,&#x27;rock&#x27;,&#x27;bomb&#x27;),1750);
+ }
+ function result(s,win=false,miss=false){get(&#x27;ar-result&#x27;).textContent=s;get(&#x27;ar-result&#x27;).classList.toggle(&#x27;win&#x27;,win);get(&#x27;ar-result&#x27;).classList.toggle(&#x27;miss&#x27;,miss)}
+ function sync(){nav.forEach((b,i)=&gt;{b.disabled=busy;b.setAttribute(&#x27;aria-pressed&#x27;,String(games[i][0]===mode))});buttons.forEach(b=&gt;b.disabled=busy||b.dataset.open===&#x27;true&#x27;);get(&#x27;ar-turn&#x27;).textContent=(busy?&#x27;Playing: &#x27;:&#x27;Next: &#x27;)+scTeam();get(&#x27;ar-reset&#x27;).disabled=busy;
+  [get(&#x27;ar-pick-a&#x27;),get(&#x27;ar-pick-b&#x27;)].forEach((b,i)=&gt;{b.disabled=busy;b.setAttribute(&#x27;aria-pressed&#x27;,String(i===team))});
+  if(window.parent!==window)window.parent.postMessage({type:&#x27;u3-r23-arcade-status&#x27;,busy,scores:[...scores],team},&#x27;*&#x27;);
+ }
+ function begin(){if(busy)return false;audioReady();busy=true;playId++;get(&#x27;ar-reward&#x27;).classList.remove(&#x27;show&#x27;);get(&#x27;ar-confetti&#x27;).replaceChildren();sync();return true}
+ function award(n,reason=&#x27;Almost!&#x27;){if(!busy)return;const label=scTeam();scores[team]+=n;const target=get(team?&#x27;ar-b&#x27;:&#x27;ar-a&#x27;);target.textContent=scores[team];if(n&gt;0){target.classList.remove(&#x27;bump&#x27;);void target.offsetWidth;target.classList.add(&#x27;bump&#x27;);rewardSound(n);confetti(n);result((n&gt;=150?&#x27;🎉 JACKPOT! &#x27;:&#x27;&#x27;)+label+&#x27; +&#x27;+n+&#x27; points!&#x27;,true)}else{tone(290,120,.32,.08,0,&#x27;triangle&#x27;);specialOverlay(&#x27;penalty&#x27;,reason,&#x27;0&#x27;);result(reason+&#x27; &#x27;+label+&#x27; — 0 points.&#x27;,false,true)}busy=false;team=1-team;sync()}
+ function applyTileReward(v){
+  if(!busy)return;
+  if(typeof v===&#x27;number&#x27;&amp;&amp;v&gt;=0){award(v);return}
+  const teamName=scTeam(),a=get(&#x27;ar-a&#x27;),b=get(&#x27;ar-b&#x27;);
+  if(v===&#x27;bomb&#x27;){
+   tone(120,42,.30,.12,0,&#x27;sawtooth&#x27;);tone(280,90,.23,.07,.08,&#x27;triangle&#x27;);const stage=get(&#x27;ar-stage&#x27;);stage.classList.remove(&#x27;boom&#x27;);void stage.offsetWidth;stage.classList.add(&#x27;boom&#x27;);setTimeout(()=&gt;stage.classList.remove(&#x27;boom&#x27;),450);specialOverlay(&#x27;bomb&#x27;,&#x27;💥 BOMB!&#x27;,&#x27;MISS TURN&#x27;);result(teamName+&#x27; hit a bomb! Miss turn — 0 points.&#x27;,false,true);
+  }else if(v===&#x27;rock&#x27;){
+   tone(180,52,.26,.10,0,&#x27;sine&#x27;);specialOverlay(&#x27;rock&#x27;,&#x27;🪨 Just a rock!&#x27;,&#x27;0&#x27;);result(teamName+&#x27; found a rock! 0 points.&#x27;,false,true);
+  }else if(v===&#x27;swap&#x27;){
+   const oldA=scores[0],oldB=scores[1];[scores[0],scores[1]]=[oldB,oldA];a.textContent=scores[0];b.textContent=scores[1];
+   for(const el of [a,b]){el.classList.remove(&#x27;bump&#x27;);void el.offsetWidth;el.classList.add(&#x27;bump&#x27;)}
+   tone(340,1100,.25,.08,0,&#x27;triangle&#x27;);tone(1100,340,.25,.08,.25,&#x27;triangle&#x27;);
+   specialOverlay(&#x27;swap&#x27;,&#x27;🔄 SWAP SCORES!&#x27;,&#x27;Bi ⇄ Trí&#x27;);result(&#x27;Scores swapped! Bi: &#x27;+oldA+&#x27; → &#x27;+scores[0]+&#x27; · Trí: &#x27;+oldB+&#x27; → &#x27;+scores[1],true);
+  }else{
+   const old=scores[team];scores[team]=Math.max(0,old+v);const lost=old-scores[team],target=team?b:a;
+   target.textContent=scores[team];target.classList.remove(&#x27;bump&#x27;);void target.offsetWidth;target.classList.add(&#x27;bump&#x27;);
+   tone(320,95,.38,.09,0,&#x27;triangle&#x27;);specialOverlay(&#x27;penalty&#x27;,&#x27;💣 PENALTY&#x27;,&#x27;−&#x27;+lost);
+   result(teamName+&#x27; — &#x27;+(lost?&#x27;−&#x27;+lost+&#x27; points!&#x27;:&#x27;0 points to deduct&#x27;)+(lost&lt;Math.abs(v)?&#x27; (minimum score: 0)&#x27;:&#x27;&#x27;),false,true);
+  }
+  busy=false;team=1-team;sync();
+ }
+ function makeBtn(label,fn,parent,primary=false){const el=document.createElement(&#x27;button&#x27;);el.type=&#x27;button&#x27;;el.className=&#x27;btn&#x27;+(primary?&#x27; btn-primary&#x27;:&#x27;&#x27;);el.textContent=label;el.addEventListener(&#x27;click&#x27;,fn);parent.appendChild(el);buttons.push(el);return el}
+ function roundRect(x,y,w,h,r,fill,stroke){c.beginPath();if(typeof c.roundRect===&#x27;function&#x27;)c.roundRect(x,y,w,h,r);else{const q=Math.max(0,Math.min(r,w/2,h/2));c.moveTo(x+q,y);c.arcTo(x+w,y,x+w,y+h,q);c.arcTo(x+w,y+h,x,y+h,q);c.arcTo(x,y+h,x,y,q);c.arcTo(x,y,x+w,y,q);c.closePath()}if(fill){c.fillStyle=fill;c.fill()}if(stroke){c.strokeStyle=stroke;c.lineWidth=1;c.stroke()}}
+ function circle(x,y,r,fill,stroke,l=1){c.beginPath();c.arc(x,y,r,0,Math.PI*2);if(fill){c.fillStyle=fill;c.fill()}if(stroke){c.strokeStyle=stroke;c.lineWidth=l;c.stroke()}}
+ function text(s,x,y,size=14,color=&#x27;#f2f5ff&#x27;,align=&#x27;center&#x27;,font=&#x27;500&#x27;){c.font=font+&#x27; &#x27;+size+&#x27;px system-ui,sans-serif&#x27;;c.fillStyle=color;c.textAlign=align;c.textBaseline=&#x27;middle&#x27;;c.fillText(s,x,y)}
+ function line(x1,y1,x2,y2,color,width=1){c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);c.strokeStyle=color;c.lineWidth=width;c.stroke()}
+ function clear(bg=&#x27;#121a33&#x27;,to=null){c.clearRect(0,0,W,H);if(to){const g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,bg);g.addColorStop(1,to);c.fillStyle=g}else c.fillStyle=bg;c.fillRect(0,0,W,H)}
+ function drawBallFace(x,y,r,color){const g=c.createRadialGradient(x-r*.3,y-r*.4,1,x,y,r);g.addColorStop(0,&#x27;#e6f3ff&#x27;);g.addColorStop(.25,color);g.addColorStop(1,color===&#x27;#ff9949&#x27;?&#x27;#b54d15&#x27;:&#x27;#1359bd&#x27;);circle(x,y,r,g,&#x27;#f3f8ff&#x27;,1);circle(x-r*.25,y-r*.3,r*.16,&#x27;rgba(255,255,255,.75)&#x27;)}
+ function drawBall(){
+  const s=state.ball;clear(&#x27;#0784be&#x27;,&#x27;#2532a6&#x27;);roundRect(4,4,352,294,12,&#x27;#153b76&#x27;,&#x27;#65c7fc&#x27;);
+  startXs.forEach((x,i)=&gt;{roundRect(x-20,7,40,23,7,i===s.selected?&#x27;#27b8ef&#x27;:&#x27;#23599a&#x27;,i===s.selected?&#x27;#ccf6ff&#x27;:&#x27;#8ac2f9&#x27;);text(&#x27;&#x27;+(i+1),x,18,13,&#x27;#fff&#x27;)});
+  s.slots.forEach((v,i)=&gt;{
+   const active=s.hit===i,negative=v&lt;0,x=i*40+2,base=negative?&#x27;#a33655&#x27;:v===150?&#x27;#efbf38&#x27;:v&gt;=100?&#x27;#e59b46&#x27;:v&gt;=80?&#x27;#8464d5&#x27;:v&gt;=60?&#x27;#22a3ac&#x27;:&#x27;#2c8bdb&#x27;;
+   const fill=active?(negative?&#x27;#e64d71&#x27;:&#x27;#29a77e&#x27;):base;
+   c.save();if(active){c.shadowColor=negative?&#x27;#ff758c&#x27;:&#x27;#7bffd6&#x27;;c.shadowBlur=12+8*(s.landingFx?1-s.landingFx.t:0)}
+   roundRect(x,249,36,49,5,fill,active?(negative?&#x27;#ffd1d8&#x27;:&#x27;#c5ffed&#x27;):&#x27;rgba(255,255,255,.42)&#x27;);c.restore();
+   roundRect(x+2,278,32,18,3,negative?&#x27;#5d1733&#x27;:&#x27;#142c50&#x27;);
+   if(i&gt;0)line(i*40,232,i*40,275,&#x27;#8495ba&#x27;,1.8);
+   c.save();c.font=&#x27;700 12.5px ui-monospace, SFMono-Regular, Consolas, monospace&#x27;;c.textAlign=&#x27;center&#x27;;c.textBaseline=&#x27;middle&#x27;;c.fillStyle=negative?&#x27;#ffccd4&#x27;:v===150?&#x27;#ffdf70&#x27;:&#x27;#ffffff&#x27;;c.fillText((negative?&#x27;−&#x27;:&#x27;+&#x27;)+Math.abs(v),20+i*40,287);c.restore();
+  });
+  pegs.forEach(p=&gt;{if(p.flash&gt;0){circle(p.x,p.y,9,&#x27;rgba(255,214,91,.22)&#x27;);circle(p.x,p.y,5.2,&#x27;#ffe17f&#x27;)}else {circle(p.x,p.y,6.4,&#x27;rgba(62,195,255,.19)&#x27;);circle(p.x,p.y,4.2,&#x27;#98dcfc&#x27;,&#x27;#e6f8ff&#x27;,.65)}});
+  if(s.trail.length&gt;1){c.beginPath();s.trail.forEach((p,i)=&gt;i?c.lineTo(p.x,p.y):c.moveTo(p.x,p.y));c.strokeStyle=s.b.color;c.globalAlpha=.28;c.lineWidth=4;c.lineCap=&#x27;round&#x27;;c.stroke();c.globalAlpha=1}
+  s.sparks.forEach(p=&gt;{c.globalAlpha=Math.max(0,p.life/.24);circle(p.x,p.y,p.r,&#x27;#ffe58c&#x27;);c.globalAlpha=1});
+  const b=s.b||{x:startXs[s.selected],y:18,color:teamColor()};drawBallFace(b.x,b.y,8,b.color);
+  if(s.landingFx){
+   const f=s.landingFx,p=f.t,slotX=f.idx*40+20,x=clamp(slotX,37,323),y=244-48*p,opacity=p&lt;.72?1:clamp((1-p)/.28,0,1);
+   c.save();c.globalAlpha=opacity;const hue=f.negative?&#x27;#ff9aa9&#x27;:&#x27;#8fffe2&#x27;;
+   // A pulse radiates directly from the landing slot, not from the centre.
+   circle(slotX,263,12+31*p,null,f.negative?&#x27;#ff8a98&#x27;:&#x27;#83ffdb&#x27;,3*(1-p)+.6);
+   c.strokeStyle=&#x27;#10294e&#x27;;c.lineWidth=5;c.lineJoin=&#x27;round&#x27;;c.textAlign=&#x27;center&#x27;;c.textBaseline=&#x27;middle&#x27;;c.font=&#x27;700 23px system-ui,sans-serif&#x27;;
+   c.strokeText(f.label,x,y);c.fillStyle=hue;c.fillText(f.label,x,y);c.restore();
+  }
+ }
+ function cancelBallLanding(){cancelAnimationFrame(ballFxRaf);state.ball.landingFx=null}
+ function startBallLanding(idx,points){
+  cancelBallLanding();const s=state.ball,amount=points&lt;0?Math.min(scores[team],Math.abs(points)):points;
+  s.landingFx={idx,negative:points&lt;0,label:points&lt;0?(amount?&#x27;−&#x27;+amount:&#x27;0&#x27;):&#x27;+&#x27;+amount,t:0};
+  drawBall();let started=0;
+  function tick(now){if(mode!==&#x27;ball&#x27;||!s.landingFx)return;if(!started)started=now;s.landingFx.t=clamp((now-started)/940,0,1);if(s.landingFx.t&gt;=1){s.landingFx=null;drawBall();return}drawBall();ballFxRaf=requestAnimationFrame(tick)}
+  ballFxRaf=requestAnimationFrame(tick);
+ }
+ function resetBallPreview(){cancelBallLanding();const s=state.ball;if(!s.slots.length)randomBallSlots();s.hit=-1;s.trail=[];s.sparks=[];s.b={x:startXs[s.selected],y:18,color:teamColor()};pegs.forEach(p=&gt;p.flash=0);drawBall()}
+ function runBall(){
+  if(!begin())return;
+  cancelBallLanding();const s=state.ball;const slotValues=randomBallSlots(),idx=rand(slotValues.length),targetX=idx*40+20,startX=startXs[s.selected];
+  s.hit=-1;s.trail=[];s.sparks=[];s.b={x:startX,y:18,color:teamColor()};pegs.forEach(p=&gt;p.flash=0);
+  tone(290,1000,.18);result(&#x27;Watch the ball bounce…&#x27;);
+  // Each slot is equally likely. The path is animated through six visible peg contacts,
+  // then the ball drops directly into its randomly selected slot with no collision loop.
+  const route=[{x:startX,y:18,peg:null}],duration=2560*(s.slow?1.9:1);
+  let lastX=startX;
+  for(let row=0;row&lt;6;row++){
+   const goal=startX+(targetX-startX)*(row+1)/7+(row&lt;5?(Math.random()-.5)*50:0);
+   const rowPegs=pegs.filter(p=&gt;p.y===42+row*39);
+   const candidates=[...rowPegs].sort((a,b)=&gt;(Math.abs(a.x-goal)+.2*Math.abs(a.x-lastX))-(Math.abs(b.x-goal)+.2*Math.abs(b.x-lastX)));
+   const p=row&lt;4&amp;&amp;Math.random()&lt;.19&amp;&amp;Math.abs(candidates[1].x-lastX)&lt;92?candidates[1]:candidates[0];
+   let direction=Math.sign((row===5?targetX:goal)-p.x);if(!direction)direction=Math.random()&lt;.5?-1:1;
+   const x=clamp(p.x+direction*9,13,347);
+   route.push({x,y:p.y-7,peg:p,dir:direction});lastX=x;
+  }
+  route.push({x:targetX,y:246,peg:null,dir:0},{x:targetX,y:266,peg:null,dir:0});
+  const times=[0,.095,.23,.365,.50,.635,.77,.92,1];
+  let start=0,previous=0,lastContact=0;
+  function frame(now){
+   if(!busy)return;if(!start){start=now;previous=now}
+   const dt=Math.min(.05,(now-previous)/1000);previous=now;const t=clamp((now-start)/duration,0,1);
+   pegs.forEach(p=&gt;p.flash=Math.max(0,p.flash-dt*5));
+   let k=0;while(k&lt;times.length-2&amp;&amp;t&gt;=times[k+1])k++;
+   // Sound and sparks are emitted at each contact exactly once.
+   while(lastContact&lt;k){lastContact++;const p=route[lastContact].peg;if(p){p.flash=1;ping();if(!reduce)for(let j=0;j&lt;6;j++){let a=Math.random()*Math.PI*2,v=35+Math.random()*85;s.sparks.push({x:p.x,y:p.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,r:1.2+Math.random()*1.3,life:.24})}}}
+   const a=route[k],b=route[k+1],u=clamp((t-times[k])/(times[k+1]-times[k]),0,1),bend=k&lt;6?(a.dir||Math.sign(b.x-a.x))*8:0;
+   s.b.x=clamp(a.x+(b.x-a.x)*u+bend*Math.sin(Math.PI*u),13,347);
+   s.b.y=a.y+(b.y-a.y)*u-(k&lt;6?8*Math.sin(Math.PI*u):0);
+   s.sparks=s.sparks.filter(p=&gt;{p.life-=dt;p.x+=p.vx*dt;p.y+=p.vy*dt;return p.life&gt;0});
+   if(!reduce){s.trail.push({x:s.b.x,y:s.b.y});if(s.trail.length&gt;18)s.trail.shift()}
+   if(t&gt;=1){s.hit=idx;s.b.x=targetX;s.b.y=266;s.trail=[];s.sparks=[];pegs.forEach(p=&gt;p.flash=0);startBallLanding(idx,slotValues[idx]);applyTileReward(slotValues[idx]);return}
+   drawBall();anim=requestAnimationFrame(frame)
+  }
+  anim=requestAnimationFrame(frame);
+ }
+ const choose=(values,selected,fn,parent)=&gt;values.map((label,i)=&gt;{const b=makeBtn(label,()=&gt;{if(busy)return;audioReady();clickSound();fn(i)},parent);b.setAttribute(&#x27;aria-pressed&#x27;,String(i===selected));return b});
+ function drawWheel(){
+  const s=state.wheel,step=Math.PI*2/wheelValues.length;clear(&#x27;#7a32b7&#x27;,&#x27;#24217d&#x27;);const x=180,y=151,r=130;
+  circle(x,y,138,&#x27;#3c257e&#x27;,&#x27;#f1b5fb&#x27;,3);for(let i=0;i&lt;24;i++){let a=i*Math.PI/12;circle(x+Math.cos(a)*134,y+Math.sin(a)*134,2.1,i%2?&#x27;#ffe58d&#x27;:&#x27;#e9c5ff&#x27;)}
+  for(let i=0;i&lt;wheelValues.length;i++){let a=-Math.PI/2+i*step+s.angle; c.beginPath();c.moveTo(x,y);c.arc(x,y,r,a,a+step);c.closePath();c.fillStyle=palette[i%palette.length];c.fill();c.strokeStyle=&#x27;#f4eefd&#x27;;c.lineWidth=1.5;c.stroke();const mid=a+step/2,xx=x+Math.cos(mid)*92,yy=y+Math.sin(mid)*92;text(String(wheelValues[i]),xx,yy,19,&#x27;#141832&#x27;,&#x27;center&#x27;,&#x27;700&#x27;)}
+  circle(x,y,24,&#x27;#342878&#x27;,&#x27;#f3eafc&#x27;,3);text(&#x27;★&#x27;,x,y,22,&#x27;#ffd773&#x27;);
+  c.beginPath();c.moveTo(165,6);c.lineTo(195,6);c.lineTo(180,39);c.closePath();c.fillStyle=&#x27;#fff2ac&#x27;;c.fill();c.strokeStyle=&#x27;#1d1b36&#x27;;c.lineWidth=2;c.stroke();
+ }
+ function runWheel(){
+  if(!begin())return;const s=state.wheel,n=wheelValues.length,step=Math.PI*2/n,idx=rand(n),from=s.angle,target=mod(-(idx+.5)*step,Math.PI*2),delta=mod(target-mod(from,Math.PI*2),Math.PI*2)+Math.PI*2*(4+rand(2));let prevSector=-1,start=0;result(&#x27;Spinning…&#x27;);
+  function frame(now){if(!start)start=now;const t=clamp((now-start)/3400,0,1),ease=1-Math.pow(1-t,3.2);s.angle=from+delta*ease;const sector=Math.floor(mod(-s.angle,Math.PI*2)/step);if(sector!==prevSector){ping();prevSector=sector}drawWheel();if(t&lt;1)anim=requestAnimationFrame(frame);else{s.angle=mod(s.angle,Math.PI*2);s.hit=idx;award(wheelValues[idx])}}
+  anim=requestAnimationFrame(frame)
+ }
+ function drawShot(){
+  const s=state.shot;clear(&#x27;#2844b5&#x27;,&#x27;#17aac4&#x27;);
+  const wall=c.createLinearGradient(0,0,0,190);wall.addColorStop(0,&#x27;#317eca&#x27;);wall.addColorStop(1,&#x27;#34d1d7&#x27;);c.fillStyle=wall;c.fillRect(0,0,360,190);
+  for(let x=0;x&lt;360;x+=45)line(x,0,x,184,&#x27;rgba(255,255,255,.11)&#x27;,1);
+  for(let y=25;y&lt;185;y+=38)line(0,y,360,y,&#x27;rgba(255,255,255,.13)&#x27;,1);
+  const floor=c.createLinearGradient(0,190,0,302);floor.addColorStop(0,&#x27;#f6ba5c&#x27;);floor.addColorStop(1,&#x27;#e6873b&#x27;);c.fillStyle=floor;c.fillRect(0,190,360,112);
+  for(let y=200;y&lt;302;y+=18)line(0,y,360,y,&#x27;rgba(134,54,17,.30)&#x27;,1);
+  c.strokeStyle=&#x27;#fff1c4&#x27;;c.lineWidth=2;c.strokeRect(112,194,136,105);c.beginPath();c.arc(180,244,42,0,Math.PI*2);c.stroke();
+  const xs=[70,180,290],ys=[126,107,88],colors=[&#x27;#70e0b4&#x27;,&#x27;#85caff&#x27;,&#x27;#ffaaa1&#x27;];
+  xs.forEach((x,i)=&gt;{const y=ys[i],made=s.hit===i,missed=s.miss===i;
+   if(made||missed){roundRect(x-43,y-61,86,59,9,made?&#x27;rgba(92,250,172,.30)&#x27;:&#x27;rgba(255,104,104,.30)&#x27;,made?&#x27;#8ff7b0&#x27;:&#x27;#ffb4a3&#x27;)}
+   roundRect(x-37,y-53,74,44,6,s.hit===i?&#x27;#7bf4af&#x27;:missed?&#x27;#ffb4ad&#x27;:&#x27;#f4f9ff&#x27;,made?&#x27;#7bf4af&#x27;:missed?&#x27;#ff7777&#x27;:&#x27;#6893c2&#x27;);
+   roundRect(x-32,y-48,64,17,4,colors[i]);text(String(shotValues[i]+shotBonus[s.difficulty])+&#x27; pts&#x27;,x,y-40,13,&#x27;#172b4c&#x27;,&#x27;center&#x27;,&#x27;700&#x27;);text(&#x27;?&#x27; ,x,y-22,13,&#x27;#223d63&#x27;);
+   c.beginPath();c.ellipse(x,y,24,7,0,0,Math.PI*2);c.strokeStyle=s.hit===i?&#x27;#abffbf&#x27;:missed?&#x27;#ff6668&#x27;:&#x27;#fc8a37&#x27;;c.lineWidth=4;c.stroke();
+   for(let n=-3;n&lt;=3;n++){let xx=x+n*6;line(xx,y+3,x+n*3.8,y+26,&#x27;#edf8ff&#x27;,1)}line(x-13,y+26,x+13,y+26,&#x27;#edf8ff&#x27;,1);
+  });
+  s.trail.forEach((p,i)=&gt;{c.globalAlpha=(i+1)/s.trail.length*.42;circle(p.x,p.y,3.5,&#x27;#ffd476&#x27;);c.globalAlpha=1});
+  const b=s.ball;const ballShade=c.createRadialGradient(b.x-4,b.y-4,1,b.x,b.y,12);ballShade.addColorStop(0,&#x27;#ffc66a&#x27;);ballShade.addColorStop(1,&#x27;#e76f24&#x27;);circle(b.x,b.y,12,ballShade,&#x27;#ffe8b1&#x27;,1.3);
+  c.beginPath();c.arc(b.x,b.y,9,Math.PI*.64,Math.PI*1.64);c.strokeStyle=&#x27;#873d18&#x27;;c.lineWidth=1.2;c.stroke();line(b.x-10,b.y,b.x+10,b.y,&#x27;#873d18&#x27;,1.2);line(b.x,b.y-11,b.x,b.y+11,&#x27;#873d18&#x27;,1.2);
+ }
+ function nextShotResult(difficulty){
+  // A constrained random bag preserves the stated ratio in each complete 10-shot
+  // group at a difficulty and never permits more than 4 hits in a row there.
+  const bag=state.shot.bags[difficulty];
+  if(bag.h+bag.m===0){bag.h=Math.round(shotChance[difficulty]*10);bag.m=10-bag.h}
+  const cap=4,canHit=bag.h&gt;0&amp;&amp;bag.streak&lt;cap&amp;&amp;(bag.h-1&lt;=cap-(bag.streak+1)+cap*bag.m);
+  const canMiss=bag.m&gt;0&amp;&amp;bag.h&lt;=cap+cap*(bag.m-1);
+  const hit=canHit&amp;&amp;(!canMiss||Math.random()&lt;bag.h/(bag.h+bag.m));
+  if(hit){bag.h--;bag.streak++}else{bag.m--;bag.streak=0}
+  return hit;
+ }
+ function nextHoop(difficulty,hit){
+  const bucket=state.shot.hoopBags[difficulty],key=hit?&#x27;hit&#x27;:&#x27;miss&#x27;;
+  if(!bucket[key].length)bucket[key]=shuffle([0,1,2]);
+  return bucket[key].pop();
+ }
+ function runShot(){
+  if(!begin())return;
+  const s=state.shot,difficulty=s.difficulty,hit=nextShotResult(difficulty),idx=nextHoop(difficulty,hit);
+  s.lastTarget=idx;
+  const missType=hit?&#x27;hit&#x27;:Math.random()&lt;.55?&#x27;airball&#x27;:&#x27;rim&#x27;,xs=[70,180,290],ys=[126,107,88];
+  const dir=idx===0?-1:idx===2?1:Math.random()&lt;.5?-1:1;
+  const destX=xs[idx]+(hit?0:dir*24),destY=ys[idx],outsideX=dir&lt;0?-28:388;
+  s.hit=-1;s.miss=-1;s.lastOutcome=missType;s.trail=[];s.ball={x:180,y:258};tone(210,650,.23,.08);result(&#x27;Ball in the air…&#x27;);let start=0,contact=false;
+  const flight=hit?1800:missType===&#x27;rim&#x27;?2200:1900,first=hit?.77:.56;
+  function frame(now){
+   if(!start)start=now;let t=clamp((now-start)/flight,0,1);
+   if(missType===&#x27;airball&#x27;){
+    if(idx===1){
+     // A centre-lane airball falls short and leaves the court at the bottom.
+     s.ball={x:180+dir*18*Math.sin(Math.PI*t),y:258+(H+27-258)*t-154*Math.sin(Math.PI*t)};
+    }else{
+     s.ball={x:180+(outsideX-180)*t,y:258+(185-258)*t-150*Math.sin(Math.PI*t)};
+    }
+    if(t&gt;=.60&amp;&amp;!contact){contact=true;result(idx===1?&#x27;Falls short!&#x27;:&#x27;Ball goes wide!&#x27;);tone(450,180,.2,.05)}
+   }else if(t&lt;first){
+    let u=t/first;s.ball={x:180+(destX-180)*u,y:258+(destY-258)*u-128*Math.sin(Math.PI*u)}
+   }else{
+    let u=(t-first)/(1-first);
+    if(!contact){contact=true;if(hit){s.hit=idx;tone(155,65,.14,.1);tone(800,1100,.1,.05,.06)}else{s.miss=idx;tone(285,120,.12,.1,0,&#x27;square&#x27;);result(&#x27;It hits the rim and bounces out!&#x27;)}}
+    if(hit)s.ball={x:destX,y:destY+45*u};
+    else s.ball={x:destX+(outsideX-destX)*u,y:destY+(268-destY)*u-78*Math.sin(Math.PI*u)};
+   }
+   if(!reduce){s.trail.push({...s.ball});if(s.trail.length&gt;12)s.trail.shift()}
+   drawShot();if(t&lt;1)anim=requestAnimationFrame(frame);
+   else award(hit?shotValues[idx]+shotBonus[difficulty]:0,missType===&#x27;rim&#x27;?&#x27;🏀 RIM OUT!&#x27;:&#x27;🏀 AIRBALL!&#x27;);
+  }anim=requestAnimationFrame(frame);
+ }
+ const pips={1:[[0,0]],2:[[-1,-1],[1,1]],3:[[-1,-1],[0,0],[1,1]],4:[[-1,-1],[1,-1],[-1,1],[1,1]],5:[[-1,-1],[1,-1],[0,0],[-1,1],[1,1]],6:[[-1,-1],[1,-1],[-1,0],[1,0],[-1,1],[1,1]]};
+ function die(x,y,face,rot,which){c.save();c.translate(x,y);c.rotate(rot);roundRect(-46,-46,92,92,17,which?&#x27;#8b51df&#x27;:&#x27;#15a2bb&#x27;,which?&#x27;#e7c6ff&#x27;:&#x27;#9cfbff&#x27;);roundRect(-42,-42,84,84,14,which?&#x27;#c3a0ff&#x27;:&#x27;#7cf5ef&#x27;);pips[face].forEach(([a,b])=&gt;circle(a*24,b*24,7,&#x27;#243b59&#x27;));c.restore()}
+ function drawDice(){let s=state.dice;clear(&#x27;#1394a3&#x27;,&#x27;#6540b5&#x27;);roundRect(16,16,328,270,18,&#x27;#284576&#x27;,&#x27;#7bceeb&#x27;);
+  text(&#x27;LUCKY DICE&#x27;,180,43,18,&#x27;#f9dc89&#x27;,&#x27;center&#x27;,&#x27;700&#x27;);const wobble=s.rolling?Math.sin(s.phase||0)*.18:0;die(113,145,s.faces[0],wobble,0);die(247,145,s.faces[1],-wobble,1);let v=s.faces[0]+s.faces[1],isDouble=s.faces[0]===s.faces[1],pts=(v-1)*10+(isDouble?20:0);text(s.rolling?&#x27;Rolling…&#x27;:pts+&#x27; pts&#x27;+(isDouble?&#x27; · DOUBLE +20!&#x27;:&#x27;&#x27;),180,253,17,&#x27;#f1e7ff&#x27;);
+ }
+ function runDice(){if(!begin())return;let s=state.dice,start=0,last=-1,final=[1+rand(6),1+rand(6)];s.rolling=true;result(&#x27;Rolling the dice…&#x27;);
+  function frame(now){if(!start)start=now;let t=clamp((now-start)/1500,0,1),n=Math.floor(t*15);s.phase=t*50;if(n!==last){last=n;s.faces=[1+rand(6),1+rand(6)];tone(230+rand(460),120,.045,.045)}drawDice();if(t&lt;1)anim=requestAnimationFrame(frame);else{s.rolling=false;s.faces=final;drawDice();const points=(final[0]+final[1]-1)*10+(final[0]===final[1]?20:0);award(points)}}
+  anim=requestAnimationFrame(frame)
+ }
+ const treasureEmojis=[&#x27;🌴&#x27;,&#x27;⛰️&#x27;,&#x27;⚓&#x27;,&#x27;🌺&#x27;,&#x27;🗿&#x27;,&#x27;🌊&#x27;,&#x27;🦜&#x27;,&#x27;🏝️&#x27;,&#x27;🧭&#x27;];
+ // All 4x4 layouts containing exactly two bombs in every row and every column.
+ const minePatterns=(()=&gt;{
+  const choices=[3,5,6,9,10,12],out=[];
+  for(const a of choices)for(const b of choices)for(const d of choices)for(const e of choices){
+   const rows=[a,b,d,e];
+   if([0,1,2,3].every(col=&gt;rows.reduce((n,r)=&gt;n+((r&gt;&gt;col)&amp;1),0)===2))out.push(rows);
+  }
+  return out;
+ })();
+ function nextMineLayout(){
+  const s=state.mine;
+  if(!s.layoutBag.length){
+   s.layoutBag=shuffle(minePatterns);
+   const lastIdx=s.layoutBag.length-1;
+   if(s.layoutBag[lastIdx].join(&#x27;,&#x27;)===s.lastLayout&amp;&amp;lastIdx&gt;0)[s.layoutBag[lastIdx],s.layoutBag[0]]=[s.layoutBag[0],s.layoutBag[lastIdx]];
+  }
+  const rows=s.layoutBag.pop();s.lastLayout=rows.join(&#x27;,&#x27;);return rows;
+ }
+ function freshTiles(kind){
+  const s=state[kind];
+  if(kind===&#x27;mine&#x27;){
+   const rows=nextMineLayout(),rewards=shuffle([70,90,100,110,120,130,140,150]);
+   s.values=Array.from({length:16},(_,i)=&gt;((rows[Math.floor(i/4)]&gt;&gt;(i%4))&amp;1)?&#x27;bomb&#x27;:rewards.pop());
+   s.opened=Array(16).fill(false);return;
+  }
+  const pool=kind===&#x27;box&#x27;?[30,60,90,110,130,150,-20,-40,&#x27;swap&#x27;]:[30,50,90,120,130,150,-20,-40,&#x27;rock&#x27;];
+  s.values=shuffle(pool);s.opened=Array(pool.length).fill(false);
+ }
+ function rewardKind(v){return v===&#x27;swap&#x27;?&#x27;swap&#x27;:v===&#x27;rock&#x27;?&#x27;rock&#x27;:v===&#x27;bomb&#x27;?&#x27;bomb&#x27;:v&lt;0?&#x27;minus&#x27;:&#x27;plus&#x27;}
+ function tileLabel(v){return v===&#x27;swap&#x27;?&#x27;SWAP&#x27;:v===&#x27;rock&#x27;?&#x27;ROCK · 0&#x27;:v===&#x27;bomb&#x27;?&#x27;BOMB · 0&#x27;:v&lt;0?&#x27;−&#x27;+Math.abs(v):&#x27;+&#x27;+v}
+ function tileIcon(kind,v){return v===&#x27;swap&#x27;?&#x27;🔄&#x27;:v===&#x27;rock&#x27;?&#x27;🪨&#x27;:v===&#x27;bomb&#x27;?&#x27;💥&#x27;:v&lt;0?&#x27;💣&#x27;:kind===&#x27;mine&#x27;?&#x27;⭐&#x27;:kind===&#x27;box&#x27;?&#x27;🎊&#x27;:&#x27;💰&#x27;}
+ function tileGrid(kind){
+  const s=state[kind],grid=get(&#x27;ar-grid&#x27;);grid.replaceChildren();grid.classList.toggle(&#x27;ar-map&#x27;,kind===&#x27;treasure&#x27;);grid.classList.toggle(&#x27;ar-mine&#x27;,kind===&#x27;mine&#x27;);
+  for(let i=0;i&lt;s.values.length;i++){
+   const btn=document.createElement(&#x27;button&#x27;);btn.type=&#x27;button&#x27;;btn.className=&#x27;ar-tile cursor-interaction&#x27;;btn.dataset.open=String(s.opened[i]);btn.dataset.kind=s.opened[i]?rewardKind(s.values[i]):&#x27;&#x27;;btn.disabled=s.opened[i]||busy;
+   const icon=document.createElement(&#x27;span&#x27;);icon.className=&#x27;emoji&#x27;;icon.textContent=s.opened[i]?tileIcon(kind,s.values[i]):kind===&#x27;box&#x27;?&#x27;🎁&#x27;:kind===&#x27;mine&#x27;?&#x27;?&#x27;:treasureEmojis[i];
+   const label=document.createElement(&#x27;span&#x27;);label.className=&#x27;num&#x27;;label.textContent=s.opened[i]?tileLabel(s.values[i]):(kind===&#x27;box&#x27;?&#x27;Box &#x27;:kind===&#x27;mine&#x27;?&#x27;Tile &#x27;:&#x27;Spot &#x27;)+(i+1);btn.appendChild(icon);btn.appendChild(label);
+   btn.setAttribute(&#x27;aria-label&#x27;,s.opened[i]?&#x27;Opened reward &#x27;+tileLabel(s.values[i]):(kind===&#x27;box&#x27;?&#x27;Open box &#x27;:kind===&#x27;mine&#x27;?&#x27;Reveal minefield tile &#x27;:&#x27;Search spot &#x27;)+(i+1));
+   btn.addEventListener(&#x27;click&#x27;,()=&gt;{
+    if(s.opened[i]||!begin())return;s.opened[i]=true;btn.dataset.open=&#x27;true&#x27;;btn.dataset.kind=rewardKind(s.values[i]);icon.textContent=tileIcon(kind,s.values[i]);label.textContent=tileLabel(s.values[i]);btn.setAttribute(&#x27;aria-label&#x27;,&#x27;Opened reward &#x27;+tileLabel(s.values[i]));
+    tone(280,850,.25,.09);result(kind===&#x27;box&#x27;?&#x27;Opening the box…&#x27;:kind===&#x27;mine&#x27;?&#x27;Revealing the tile…&#x27;:&#x27;Digging for treasure…&#x27;);
+    const token=playId;setTimeout(()=&gt;{if(token===playId&amp;&amp;busy)applyTileReward(s.values[i])},380)
+   });
+   grid.appendChild(btn);buttons.push(btn);
+  }
+ }
+ function render(){
+  cancelBallLanding();root.setAttribute(&#x27;data-mode&#x27;,mode);buttons.length=0;get(&#x27;ar-top&#x27;).replaceChildren();get(&#x27;ar-actions&#x27;).replaceChildren();get(&#x27;ar-grid&#x27;).hidden=![&#x27;box&#x27;,&#x27;treasure&#x27;,&#x27;mine&#x27;].includes(mode);canvas.hidden=[&#x27;box&#x27;,&#x27;treasure&#x27;,&#x27;mine&#x27;].includes(mode);
+  const g=games.find(g=&gt;g[0]===mode);get(&#x27;ar-title&#x27;).textContent=g[1]+&#x27; &#x27;+g[3];get(&#x27;ar-reward&#x27;).classList.remove(&#x27;show&#x27;);get(&#x27;ar-confetti&#x27;).replaceChildren();
+  const top=get(&#x27;ar-top&#x27;),actions=get(&#x27;ar-actions&#x27;);
+  if(mode===&#x27;ball&#x27;){const s=state.ball;const wrap=document.createElement(&#x27;div&#x27;);wrap.className=&#x27;ar-choices&#x27;;top.appendChild(wrap);let picks=choose([&#x27;1&#x27;,&#x27;2&#x27;,&#x27;3&#x27;,&#x27;4&#x27;,&#x27;5&#x27;],s.selected,i=&gt;{s.selected=i;picks.forEach((b,j)=&gt;b.setAttribute(&#x27;aria-pressed&#x27;,String(i===j)));resetBallPreview()},wrap);makeBtn(&#x27;🏓 Drop the ball!&#x27;,runBall,actions,true);const slow=makeBtn(s.slow?&#x27;Slow motion: ON&#x27;:&#x27;Slow motion: OFF&#x27;,()=&gt;{s.slow=!s.slow;slow.textContent=s.slow?&#x27;Slow motion: ON&#x27;:&#x27;Slow motion: OFF&#x27;},actions);if(s.hit&lt;0)resetBallPreview();else drawBall();result(&#x27;Choose a drop point. Nine unique scores reshuffle every drop. Red slots deduct points.&#x27;);
+  }else if([&#x27;box&#x27;,&#x27;treasure&#x27;,&#x27;mine&#x27;].includes(mode)){const s=state[mode];if(!s.values.length)freshTiles(mode);tileGrid(mode);makeBtn(mode===&#x27;box&#x27;?&#x27;Shuffle boxes&#x27;:mode===&#x27;mine&#x27;?&#x27;↻ Retry — New layout&#x27;:&#x27;New treasure map&#x27;,()=&gt;{if(busy)return;audioReady();clickSound();freshTiles(mode);render()},actions);result(mode===&#x27;box&#x27;?&#x27;Choose a box: bonus, penalty, or swap scores.&#x27;:mode===&#x27;mine&#x27;?&#x27;⭐ 8 safe stars · 💣 8 hidden bombs · Miss turn if you hit a bomb&#x27;:&#x27;Choose a spot: treasure, rock, or hidden penalty.&#x27;);
+  }else if(mode===&#x27;wheel&#x27;){drawWheel();makeBtn(&#x27;🎡 Spin the wheel!&#x27;,runWheel,actions,true);result(&#x27;Spin to win a random reward.&#x27;);
+  }else if(mode===&#x27;shot&#x27;){const s=state.shot;let picks=choose([&#x27;Easy · 80% · +0&#x27;,&#x27;Medium · 70% · +10&#x27;,&#x27;Hard · 60% · +20&#x27;],s.difficulty,i=&gt;{s.difficulty=i;s.hit=-1;s.miss=-1;s.ball={x:180,y:258};s.trail=[];picks.forEach((b,j)=&gt;b.setAttribute(&#x27;aria-pressed&#x27;,String(i===j)));drawShot()},top);top.className=&#x27;ar-difficulty&#x27;;drawShot();makeBtn(&#x27;🏀 Shoot!&#x27;,()=&gt;{s.ball={x:180,y:258};runShot()},actions,true);result(&#x27;Random direction: left, centre and right are distributed evenly.&#x27;);
+  }else{drawDice();makeBtn(&#x27;🎲 Roll both dice!&#x27;,runDice,actions,true);result(&#x27;Score = (dice total − 1) × 10. Doubles add 20 bonus points.&#x27;)}
+  sync();
+ }
+ games.forEach((g,i)=&gt;{const b=document.createElement(&#x27;button&#x27;);b.type=&#x27;button&#x27;;b.className=&#x27;btn ar-mode&#x27;;b.setAttribute(&#x27;data-game&#x27;,g[0]);b.textContent=g[1]+&#x27; &#x27;+g[2];b.addEventListener(&#x27;click&#x27;,()=&gt;{if(busy)return;audioReady();clickSound();mode=g[0];get(&#x27;ar-top&#x27;).className=&#x27;&#x27;;render()});get(&#x27;ar-nav&#x27;).appendChild(b);nav.push(b)});
+ [get(&#x27;ar-pick-a&#x27;),get(&#x27;ar-pick-b&#x27;)].forEach((b,i)=&gt;b.addEventListener(&#x27;click&#x27;,()=&gt;{
+  if(busy)return;team=i;audioReady();clickSound();if(mode===&#x27;ball&#x27;&amp;&amp;state.ball.hit&lt;0)resetBallPreview();sync();
+ }));
+ document.addEventListener(&#x27;keydown&#x27;,e=&gt;{if(e.key===&#x27;Escape&#x27;&amp;&amp;!busy&amp;&amp;window.parent!==window){e.preventDefault();window.parent.postMessage({type:&#x27;u3-r23-arcade-close&#x27;},&#x27;*&#x27;)}});
+ get(&#x27;ar-sound&#x27;).addEventListener(&#x27;change&#x27;,()=&gt;{if(get(&#x27;ar-sound&#x27;).checked){audioReady();clickSound()}});
+ get(&#x27;ar-reset&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;{if(busy)return;cancelAnimationFrame(anim);playId++;scores.fill(0);team=0;get(&#x27;ar-a&#x27;).textContent=&#x27;0&#x27;;get(&#x27;ar-b&#x27;).textContent=&#x27;0&#x27;;freshTiles(&#x27;box&#x27;);freshTiles(&#x27;treasure&#x27;);freshTiles(&#x27;mine&#x27;);randomBallSlots();state.ball.hit=-1;state.ball.b=null;state.wheel.angle=0;state.shot.hit=-1;state.shot.miss=-1;state.shot.ball={x:180,y:258};state.shot.trail=[];state.shot.bags=[{h:0,m:0,streak:0},{h:0,m:0,streak:0},{h:0,m:0,streak:0}];state.shot.hoopBags=[{hit:[],miss:[]},{hit:[],miss:[]},{hit:[],miss:[]}];state.shot.lastTarget=null;state.shot.lastOutcome=null;state.dice.faces=[1,1];render()});
+ freshTiles(&#x27;box&#x27;);freshTiles(&#x27;treasure&#x27;);freshTiles(&#x27;mine&#x27;);randomBallSlots();render();
+})();
+&lt;/script&gt;
+&lt;/div&gt;
+&lt;/body&gt;&lt;/html&gt;"></iframe>
+  </div>
+</dialog>
+<script id="r23-arcade-bridge">
+(()=>{
+ const dialog=document.getElementById('r23-arcade-dialog');
+ const frame=document.getElementById('r23-arcade-frame');
+ const closeBtn=document.getElementById('r23-arcade-close');
+ let busy=false, previousFocus=null, previousOverflow='';
+ function launch(){
+  if(dialog.open)return;
+  previousFocus=document.activeElement;previousOverflow=document.body.style.overflow;
+  document.body.style.overflow='hidden';
+  try{dialog.showModal()}catch(e){dialog.setAttribute('open','')}
+  closeBtn.focus();
+ }
+ function restore(){
+  document.body.style.overflow=previousOverflow;
+  if(previousFocus?.isConnected)previousFocus.focus({preventScroll:true});
+  else document.getElementById('r23-arcade-launch')?.focus({preventScroll:true});
+ }
+ function close(){
+  if(busy||!dialog.open)return;
+  if(typeof dialog.close==='function')dialog.close();
+  else {dialog.removeAttribute('open');restore()}
+ }
+ dialog.addEventListener('close',restore);
+ dialog.addEventListener('cancel',e=>{e.preventDefault();close()});
+ closeBtn.addEventListener('click',close);
+ window.addEventListener('message',e=>{
+  if(e.source!==frame.contentWindow||!e.data)return;
+  if(e.data.type==='u3-r23-arcade-status'){
+   busy=!!e.data.busy;closeBtn.disabled=busy;
+   closeBtn.textContent=busy?'Playing…':'← Return to lesson';
+  }else if(e.data.type==='u3-r23-arcade-close')close();
+ });
+ function addNavButton(){
+  const n=document.getElementById('nav');if(!n||document.getElementById('r23-arcade-launch'))return;
+  const b=document.createElement('button');b.type='button';b.id='r23-arcade-launch';b.textContent='🕹️ Reward Arcade';b.setAttribute('aria-haspopup','dialog');b.addEventListener('click',launch);
+  const target=Array.from(n.querySelectorAll('button')).find(b=>b.textContent.trim()==='Games');
+  if(target)target.insertAdjacentElement('afterend',b);else n.insertBefore(b,n.querySelector('.spacer'));
+ }
+ function addGameEntry(){
+  if(state.page!=='Games')return;
+  const app=document.getElementById('app');if(!app||document.getElementById('r23-arcade-game-entry'))return;
+  const entry=document.createElement('div');entry.id='r23-arcade-game-entry';
+  const msg=document.createElement('div');msg.innerHTML='<strong>Lucky Score Arcade 9.0</strong><span>Play a reward round after each learning challenge.</span>';
+  const b=document.createElement('button');b.type='button';b.id='r23-arcade-game-launch';b.textContent='🕹️ Open Reward Arcade';b.addEventListener('click',launch);entry.append(msg,b);app.prepend(entry);
+ }
+ const r23PrevNav=nav;
+ nav=function(...args){const result=r23PrevNav(...args);addNavButton();return result};
+ const r23PrevRender=render;
+ render=function(...args){const result=r23PrevRender(...args);addGameEntry();return result};
+ addNavButton();addGameEntry();
+})();
+</script>
+</body></html>
